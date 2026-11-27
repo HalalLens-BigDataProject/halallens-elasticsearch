@@ -1,0 +1,39 @@
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Certificates
+*.pem
+*.key
+*.crt
+
+# Raw datasets
+data/sources/*
+!data/sources/.gitkeep
+
+# Processed datasets
+data/processed/*
+!data/processed/knowledge-base.json
+
+# Generated output
+output/*
+!output/.gitkeep
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
