@@ -1,0 +1,74 @@
+{
+  "settings": {
+    "number_of_shards": 1,
+    "number_of_replicas": 0,
+    "analysis": {
+      "normalizer": {
+        "ingredient_normalizer": {
+          "type": "custom",
+          "filter": ["lowercase", "trim"]
+        }
+      }
+    }
+  },
+  "mappings": {
+    "dynamic": "strict",
+    "properties": {
+      "ingredient_id": {
+        "type": "keyword"
+      },
+      "ingredient_name": {
+        "type": "keyword",
+        "normalizer": "ingredient_normalizer",
+        "fields": {
+          "text": {
+            "type": "text"
+          }
+        }
+      },
+      "aliases": {
+        "type": "keyword",
+        "normalizer": "ingredient_normalizer"
+      },
+      "e_numbers": {
+        "type": "keyword",
+        "normalizer": "ingredient_normalizer"
+      },
+      "classification": {
+        "type": "keyword"
+      },
+      "origin": {
+        "type": "keyword"
+      },
+      "reason": {
+        "type": "text"
+      },
+      "evidence": {
+        "type": "nested",
+        "properties": {
+          "title": {
+            "type": "text"
+          },
+          "source": {
+            "type": "keyword"
+          },
+          "url": {
+            "type": "keyword"
+          },
+          "description": {
+            "type": "text"
+          }
+        }
+      },
+      "requires_verification": {
+        "type": "boolean"
+      },
+      "is_verified": {
+        "type": "boolean"
+      },
+      "updated_at": {
+        "type": "date"
+      }
+    }
+  }
+}

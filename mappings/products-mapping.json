@@ -1,0 +1,140 @@
+{
+  "settings": {
+    "number_of_shards": 1,
+    "number_of_replicas": 0,
+    "analysis": {
+      "normalizer": {
+        "ingredient_normalizer": {
+          "type": "custom",
+          "filter": ["lowercase", "trim"]
+        }
+      }
+    }
+  },
+  "mappings": {
+    "dynamic": "strict",
+    "properties": {
+      "request_id": {
+        "type": "keyword"
+      },
+      "product_id": {
+        "type": "keyword"
+      },
+      "barcode": {
+        "type": "keyword"
+      },
+      "source": {
+        "type": "keyword"
+      },
+      "product_name": {
+        "type": "text",
+        "fields": {
+          "keyword": {
+            "type": "keyword",
+            "ignore_above": 512
+          }
+        }
+      },
+      "brand": {
+        "type": "text",
+        "fields": {
+          "keyword": {
+            "type": "keyword"
+          }
+        }
+      },
+      "ingredients_text": {
+        "type": "text"
+      },
+      "ingredients": {
+        "type": "keyword",
+        "normalizer": "ingredient_normalizer"
+      },
+      "additives": {
+        "type": "keyword",
+        "normalizer": "ingredient_normalizer"
+      },
+      "halal_status": {
+        "type": "keyword"
+      },
+      "flagged_ingredients": {
+        "type": "nested",
+        "properties": {
+          "ingredient_id": {
+            "type": "keyword"
+          },
+          "name": {
+            "type": "keyword",
+            "normalizer": "ingredient_normalizer"
+          },
+          "classification": {
+            "type": "keyword"
+          },
+          "origin": {
+            "type": "keyword"
+          },
+          "reason": {
+            "type": "text"
+          },
+          "is_verified": {
+            "type": "boolean"
+          },
+          "evidence": {
+            "type": "nested",
+            "properties": {
+              "title": {
+                "type": "text"
+              },
+              "source": {
+                "type": "keyword"
+              },
+              "url": {
+                "type": "keyword"
+              },
+              "description": {
+                "type": "text"
+              }
+            }
+          }
+        }
+      },
+      "unknown_ingredients": {
+        "type": "keyword",
+        "normalizer": "ingredient_normalizer"
+      },
+      "reasons": {
+        "type": "text"
+      },
+      "ingredient_count": {
+        "type": "integer"
+      },
+      "flagged_count": {
+        "type": "integer"
+      },
+      "bloom_filter_hits": {
+        "type": "integer"
+      },
+      "bloom_filter_misses": {
+        "type": "integer"
+      },
+      "exact_lookup_count": {
+        "type": "integer"
+      },
+      "processing_time_ms": {
+        "type": "double"
+      },
+      "is_test_data": {
+        "type": "boolean"
+      },
+      "knowledge_base_version": {
+        "type": "keyword"
+      },
+      "analyzed_at": {
+        "type": "date"
+      },
+      "created_at": {
+        "type": "date"
+      }
+    }
+  }
+}
