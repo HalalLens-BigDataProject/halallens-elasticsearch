@@ -1,0 +1,124 @@
+[
+  {
+    "ingredient_id": "ING001",
+    "ingredient_name": "pork",
+    "aliases": ["swine meat", "pig meat"],
+    "e_numbers": [],
+    "classification": "HARAM",
+    "origin": "animal",
+    "reason": "Porcine ingredient",
+    "evidence": [],
+    "requires_verification": false,
+    "is_verified": false
+  },
+  {
+    "ingredient_id": "ING002",
+    "ingredient_name": "lard",
+    "aliases": ["pork fat", "pig fat"],
+    "e_numbers": [],
+    "classification": "HARAM",
+    "origin": "animal",
+    "reason": "Fat derived from pigs",
+    "evidence": [],
+    "requires_verification": false,
+    "is_verified": false
+  },
+  {
+    "ingredient_id": "ING003",
+    "ingredient_name": "porcine gelatin",
+    "aliases": ["pork gelatin", "pig gelatin"],
+    "e_numbers": [],
+    "classification": "HARAM",
+    "origin": "animal",
+    "reason": "Gelatin derived from pigs",
+    "evidence": [],
+    "requires_verification": false,
+    "is_verified": false
+  },
+  {
+    "ingredient_id": "ING004",
+    "ingredient_name": "gelatin",
+    "aliases": ["gelatine"],
+    "e_numbers": ["e441"],
+    "classification": "MUSHBOOH",
+    "origin": "unknown",
+    "reason": "Classification depends on the source",
+    "evidence": [],
+    "requires_verification": true,
+    "is_verified": false
+  },
+  {
+    "ingredient_id": "ING005",
+    "ingredient_name": "mono and diglycerides",
+    "aliases": [
+      "mono and diglycerides of fatty acids"
+    ],
+    "e_numbers": ["e471"],
+    "classification": "MUSHBOOH",
+    "origin": "variable",
+    "reason": "May originate from plant or animal fats",
+    "evidence": [],
+    "requires_verification": true,
+    "is_verified": false
+  },
+  {
+    "ingredient_id": "ING006",
+    "ingredient_name": "rennet",
+    "aliases": ["rennet enzyme"],
+    "e_numbers": [],
+    "classification": "MUSHBOOH",
+    "origin": "variable",
+    "reason": "Source and production method require verification",
+    "evidence": [],
+    "requires_verification": true,
+    "is_verified": false
+  },
+  {
+    "ingredient_id": "ING007",
+    "ingredient_name": "glycerol",
+    "aliases": ["glycerin", "glycerine"],
+    "e_numbers": ["e422"],
+    "classification": "MUSHBOOH",
+    "origin": "variable",
+    "reason": "Ingredient source requires verification",
+    "evidence": [],
+    "requires_verification": true,
+    "is_verified": false
+  },
+  {
+    "ingredient_id": "ING008",
+    "ingredient_name": "sugar",
+    "aliases": ["sucrose"],
+    "e_numbers": [],
+    "classification": "HALAL",
+    "origin": "plant",
+    "reason": "Assumed acceptable for development testing",
+    "evidence": [],
+    "requires_verification": false,
+    "is_verified": false
+  },
+  {
+    "ingredient_id": "ING009",
+    "ingredient_name": "water",
+    "aliases": ["aqua"],
+    "e_numbers": [],
+    "classification": "HALAL",
+    "origin": "mineral",
+    "reason": "Assumed acceptable for development testing",
+    "evidence": [],
+    "requires_verification": false,
+    "is_verified": false
+  },
+  {
+    "ingredient_id": "ING010",
+    "ingredient_name": "salt",
+    "aliases": ["sodium chloride"],
+    "e_numbers": [],
+    "classification": "HALAL",
+    "origin": "mineral",
+    "reason": "Assumed acceptable for development testing",
+    "evidence": [],
+    "requires_verification": false,
+    "is_verified": false
+  }
+]
