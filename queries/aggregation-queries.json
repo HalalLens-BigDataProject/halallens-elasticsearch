@@ -1,0 +1,182 @@
+{
+  "knowledge_base_distribution": {
+    "index": "knowledge-base",
+    "body": {
+      "size": 0,
+      "aggs": {
+        "classification_counts": {
+          "terms": {
+            "field": "classification",
+            "size": 10
+          }
+        }
+      }
+    }
+  },
+  "knowledge_base_verification": {
+    "index": "knowledge-base",
+    "body": {
+      "size": 0,
+      "aggs": {
+        "verification_status": {
+          "terms": {
+            "field": "is_verified"
+          }
+        },
+        "requires_verification": {
+          "terms": {
+            "field": "requires_verification"
+          }
+        }
+      }
+    }
+  },
+  "product_classification_distribution": {
+    "index": "products",
+    "body": {
+      "size": 0,
+      "aggs": {
+        "classification_counts": {
+          "terms": {
+            "field": "halal_status",
+            "size": 10
+          }
+        }
+      }
+    }
+  },
+  "top_flagged_ingredients": {
+    "index": "products",
+    "body": {
+      "size": 0,
+      "aggs": {
+        "flagged": {
+          "nested": {
+            "path": "flagged_ingredients"
+          },
+          "aggs": {
+            "top_10": {
+              "terms": {
+                "field": "flagged_ingredients.name",
+                "size": 10,
+                "order": {
+                  "_count": "desc"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "classification_per_five_minutes": {
+    "index": "products",
+    "body": {
+      "size": 0,
+      "aggs": {
+        "time_windows": {
+          "date_histogram": {
+            "field": "analyzed_at",
+            "fixed_interval": "5m",
+            "min_doc_count": 1
+          },
+          "aggs": {
+            "classification_counts": {
+              "terms": {
+                "field": "halal_status",
+                "size": 10
+              }
+            },
+            "flagged": {
+              "nested": {
+                "path": "flagged_ingredients"
+              },
+              "aggs": {
+                "top_10": {
+                  "terms": {
+                    "field": "flagged_ingredients.name",
+                    "size": 10
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "processing_latency": {
+    "index": "products",
+    "body": {
+      "size": 0,
+      "aggs": {
+        "latency_statistics": {
+          "stats": {
+            "field": "processing_time_ms"
+          }
+        },
+        "latency_percentiles": {
+          "percentiles": {
+            "field": "processing_time_ms",
+            "percents": [50, 95, 99]
+          }
+        }
+      }
+    }
+  },
+  "bloom_filter_statistics": {
+    "index": "products",
+    "body": {
+      "size": 0,
+      "aggs": {
+        "total_bloom_hits": {
+          "sum": {
+            "field": "bloom_filter_hits"
+          }
+        },
+        "total_bloom_misses": {
+          "sum": {
+            "field": "bloom_filter_misses"
+          }
+        },
+        "total_exact_lookups": {
+          "sum": {
+            "field": "exact_lookup_count"
+          }
+        },
+        "total_ingredients": {
+          "sum": {
+            "field": "ingredient_count"
+          }
+        }
+      }
+    }
+  },
+  "data_source_distribution": {
+    "index": "products",
+    "body": {
+      "size": 0,
+      "aggs": {
+        "source_counts": {
+          "terms": {
+            "field": "source",
+            "size": 10
+          }
+        }
+      }
+    }
+  },
+  "test_data_distribution": {
+    "index": "products",
+    "body": {
+      "size": 0,
+      "aggs": {
+        "data_types": {
+          "terms": {
+            "field": "is_test_data"
+          }
+        }
+      }
+    }
+  }
+}
