@@ -1,0 +1,180 @@
+{
+  "exact_ingredient_lookup": {
+    "index": "knowledge-base",
+    "body": {
+      "size": 10,
+      "query": {
+        "bool": {
+          "should": [
+            {
+              "term": {
+                "ingredient_name": "{{ingredient}}"
+              }
+            },
+            {
+              "term": {
+                "aliases": "{{ingredient}}"
+              }
+            },
+            {
+              "term": {
+                "e_numbers": "{{ingredient}}"
+              }
+            }
+          ],
+          "minimum_should_match": 1
+        }
+      }
+    }
+  },
+  "ingredient_text_search": {
+    "index": "knowledge-base",
+    "body": {
+      "query": {
+        "match": {
+          "ingredient_name.text": "{{query}}"
+        }
+      }
+    }
+  },
+  "ingredients_by_classification": {
+    "index": "knowledge-base",
+    "body": {
+      "query": {
+        "term": {
+          "classification": "{{classification}}"
+        }
+      }
+    }
+  },
+  "ingredients_requiring_verification": {
+    "index": "knowledge-base",
+    "body": {
+      "query": {
+        "term": {
+          "requires_verification": true
+        }
+      }
+    }
+  },
+  "product_by_barcode": {
+    "index": "products",
+    "body": {
+      "size": 1,
+      "query": {
+        "term": {
+          "barcode": "{{barcode}}"
+        }
+      },
+      "sort": [
+        {
+          "analyzed_at": {
+            "order": "desc"
+          }
+        }
+      ]
+    }
+  },
+  "product_by_request_id": {
+    "index": "products",
+    "body": {
+      "query": {
+        "term": {
+          "request_id": "{{request_id}}"
+        }
+      }
+    }
+  },
+  "product_name_search": {
+    "index": "products",
+    "body": {
+      "query": {
+        "multi_match": {
+          "query": "{{query}}",
+          "fields": [
+            "product_name^3",
+            "brand^2",
+            "ingredients_text"
+          ]
+        }
+      }
+    }
+  },
+  "fuzzy_product_search": {
+    "index": "products",
+    "body": {
+      "query": {
+        "match": {
+          "product_name": {
+            "query": "{{query}}",
+            "fuzziness": "AUTO"
+          }
+        }
+      }
+    }
+  },
+  "products_by_classification": {
+    "index": "products",
+    "body": {
+      "query": {
+        "bool": {
+          "filter": [
+            {
+              "term": {
+                "halal_status": "{{classification}}"
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "product_search_with_filter": {
+    "index": "products",
+    "body": {
+      "query": {
+        "bool": {
+          "must": [
+            {
+              "match": {
+                "product_name": "{{query}}"
+              }
+            }
+          ],
+          "filter": [
+            {
+              "term": {
+                "halal_status": "{{classification}}"
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "products_containing_ingredient": {
+    "index": "products",
+    "body": {
+      "query": {
+        "term": {
+          "ingredients": "{{ingredient}}"
+        }
+      }
+    }
+  },
+  "products_with_flagged_ingredient": {
+    "index": "products",
+    "body": {
+      "query": {
+        "nested": {
+          "path": "flagged_ingredients",
+          "query": {
+            "term": {
+              "flagged_ingredients.name": "{{ingredient}}"
+            }
+          }
+        }
+      }
+    }
+  }
+}
