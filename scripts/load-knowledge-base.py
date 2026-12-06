@@ -1,3 +1,4 @@
+import argparse
 import json
 import os
 from pathlib import Path
@@ -182,6 +183,33 @@ def index_ingredients(client, ingredients):
 
 
 def main():
+
+    global DATA_FILE, INDEX_NAME
+
+    parser = argparse.ArgumentParser(
+        description="Validate and index a knowledge base"
+    )
+
+    parser.add_argument(
+        "--data",
+        type=Path,
+        default=DATA_FILE,
+        help="Knowledge base JSON file"
+    )
+
+    parser.add_argument(
+        "--index",
+        default=INDEX_NAME,
+        help="Target Elasticsearch index"
+    )
+
+    args = parser.parse_args()
+
+    DATA_FILE = args.data.resolve()
+    INDEX_NAME = args.index
+
+    print(f"Data file: {DATA_FILE}")
+    print(f"Target index: {INDEX_NAME}")
 
     ingredients = load_ingredients()
 
