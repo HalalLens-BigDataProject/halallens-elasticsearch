@@ -1,6 +1,6 @@
 {
   "knowledge_base_distribution": {
-    "index": "knowledge-base",
+    "index": "knowledge-base-v1",
     "body": {
       "size": 0,
       "aggs": {
@@ -14,7 +14,7 @@
     }
   },
   "knowledge_base_verification": {
-    "index": "knowledge-base",
+    "index": "knowledge-base-v1",
     "body": {
       "size": 0,
       "aggs": {
@@ -118,7 +118,11 @@
         "latency_percentiles": {
           "percentiles": {
             "field": "processing_time_ms",
-            "percents": [50, 95, 99]
+            "percents": [
+              50,
+              95,
+              99
+            ]
           }
         }
       }
@@ -148,6 +152,16 @@
           "sum": {
             "field": "ingredient_count"
           }
+        },
+        "total_false_positives": {
+          "sum": {
+            "field": "bloom_false_positives"
+          }
+        },
+        "total_avoided_lookups": {
+          "sum": {
+            "field": "avoided_lookup_count"
+          }
         }
       }
     }
@@ -174,6 +188,148 @@
         "data_types": {
           "terms": {
             "field": "is_test_data"
+          }
+        }
+      }
+    }
+  },
+  "top_unknown_ingredients": {
+    "index": "products",
+    "body": {
+      "size": 0,
+      "aggs": {
+        "unknown_ingredients": {
+          "terms": {
+            "field": "unknown_ingredients",
+            "size": 20
+          }
+        }
+      }
+    }
+  },
+  "ingredient_coverage": {
+    "index": "products",
+    "body": {
+      "size": 0,
+      "aggs": {
+        "total_ingredients": {
+          "sum": {
+            "field": "ingredient_count"
+          }
+        },
+        "matched_ingredients": {
+          "sum": {
+            "field": "matched_ingredient_count"
+          }
+        },
+        "unknown_ingredients": {
+          "sum": {
+            "field": "unknown_ingredient_count"
+          }
+        }
+      }
+    }
+  },
+  "bloom_strategy_comparison": {
+    "index": "bloom-evaluation",
+    "body": {
+      "size": 0,
+      "aggs": {
+        "evaluation_types": {
+          "terms": {
+            "field": "evaluation_type",
+            "size": 10
+          },
+          "aggs": {
+            "dataset_sizes": {
+              "terms": {
+                "field": "dataset_size",
+                "size": 20
+              },
+              "aggs": {
+                "strategies": {
+                  "terms": {
+                    "field": "strategy",
+                    "size": 10
+                  },
+                  "aggs": {
+                    "average_memory_bytes": {
+                      "avg": {
+                        "field": "memory_bytes"
+                      }
+                    },
+                    "average_lookup_time": {
+                      "avg": {
+                        "field": "lookup_time_ms"
+                      }
+                    },
+                    "average_requests": {
+                      "avg": {
+                        "field": "elasticsearch_requests"
+                      }
+                    },
+                    "average_false_positive_rate": {
+                      "avg": {
+                        "field": "observed_false_positive_rate"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "flagged_ingredient_windows": {
+    "index": "flagged-ingredients-5m",
+    "body": {
+      "size": 0,
+      "aggs": {
+        "windows": {
+          "date_histogram": {
+            "field": "window_start",
+            "fixed_interval": "5m",
+            "min_doc_count": 1
+          },
+          "aggs": {
+            "ingredients": {
+              "terms": {
+                "field": "ingredient_name",
+                "size": 20
+              },
+              "aggs": {
+                "occurrences": {
+                  "sum": {
+                    "field": "occurrence_count"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "classification_by_event_time": {
+    "index": "products",
+    "body": {
+      "size": 0,
+      "aggs": {
+        "time_windows": {
+          "date_histogram": {
+            "field": "event_time",
+            "fixed_interval": "5m",
+            "min_doc_count": 1
+          },
+          "aggs": {
+            "classifications": {
+              "terms": {
+                "field": "halal_status",
+                "size": 10
+              }
+            }
           }
         }
       }
