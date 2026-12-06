@@ -1,0 +1,328 @@
+e_code,official_name,source,source_url
+E100,Curcumin,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E101,(i) Riboflavin,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E102,Tartrazine,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E104,Quinoline yellow,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E110,Sunset Yellow FCF; Orange Yellow S,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E1103,Invertase,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E1105,Lysozyme,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E120,Cochineal; Carminic acid; Carmines,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E1200,Polydextrose,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E1201,Polyvinylpyrrolidone,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E1202,Polyvinylpolypyrrolidone,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E1203,Polyvinyl alcohol,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E1204,Pullulan,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E1205,Basic methacrylate copolymer,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E1206,Neutral methacrylate copolymer,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E1207,Anionic methacrylate copolymer,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E1208,Polyvinylpyrrolidone-vinyl  acetate copolymer,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E1209,Polyvinyl alcohol-polyethylene glycol-graft- co-polymer,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E122,Azorubine; Carmoisine,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E123,Amaranth,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E124,Ponceau 4R; Cochineal Red A,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E127,Erythrosine,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E129,Allura Red AC,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E131,Patent Blue V,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E132,Indigotine; Indigo Carmine,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E133,Brilliant Blue FCF,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E140,Chlorophylls and chlorophyllins,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E1404,Oxidised starch,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E141,Copper complexes of chlorophyll and chlorophyllins,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E1410,Monostarch phosphate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E1412,Distarch phosphate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E1413,Phosphated distarch phosphate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E1414,Acetylated distarch phosphate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E142,Green S,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E1420,Acetylated starch,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E1422,Acetylated distarch adipate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E1440,Hydroxyl propyl starch,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E1442,Hydroxy propyl distarch phosphate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E1450,Starch sodium octenyl succinate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E1451,Acetylated oxidised starch,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E1452,Starch aluminium Octenyl succinate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E1505,Triethyl citrate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E150A,Plain caramel,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E150B,Caustic sulphite caramel,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E150C,Ammonia caramel,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E150D,Sulphite ammonia caramel,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E151,Brilliant Black BN; Black PN,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E1517,Glyceryl diacetate (diacetin),UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E1518,Glyceryl triacetate; triacetin,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E1519,Benzyl alcohol,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E1520,"Propan-1,2-diol; propylene glycol",UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E1521,Polyethylene glycol,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E153,Vegetable carbon,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E155,Brown HT,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E160A,Carotenes,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E160B(I),"Annatto, bixin",UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E160B(II),"Annatto, norbixin",UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E160C,Paprika extract; Capsanthian; Capsorubin,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E160D,Lycopene,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E160E,Beta-apo-8’-carotenal (C30),UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E161B,Lutein,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E161G,Canthaxanthin,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E162,Beetroot Red; Betanin,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E163,Anthocyanins,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E170,Calcium carbonate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E171,Titanium dioxide; not permitted for use in Northern Ireland,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E172,Iron oxides and hydroxides,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E173,Aluminium,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E174,Silver,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E175,Gold,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E180,Litholrubine BK,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E200,Sorbic acid,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E202,Potassium sorbate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E210,Benzoic acid,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E211,Sodium benzoate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E212,Potassium benzoate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E213,Calcium benzoate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E214,Ethyl p-hydroxybenzoate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E215,Sodium ethyl p-hydroxybenzoate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E218,Methyl p-hydroxybenzoate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E219,Sodium methyl p-hydroxybenzoate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E220,Sulphur dioxide,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E221,Sodium sulphite,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E222,Sodium hydrogen sulphite,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E223,Sodium metabisulphite,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E224,Potassium metabisulphite,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E226,Calcium sulphite,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E227,Calcium hydrogen sulphite,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E228,Potassium hydrogen sulphite,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E234,Nisin,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E235,Natamycin,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E239,Hexamethylene tetramine,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E242,Dimethyl dicarbonate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E243,Ethyl lauroyl arginate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E249,Potassium nitrite,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E250,Sodium nitrite,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E251,Sodium nitrate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E252,Potassium nitrate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E260,Acetic acid,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E261,Potassium acetate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E262,Sodium acetate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E263,Calcium acetate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E270,Lactic acid,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E280,Propionic acid,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E281,Sodium propionate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E282,Calcium propionate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E283,Potassium propionate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E284,Boric acid,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E285,Sodium tetraborate; borax,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E290,Carbon dioxide,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E296,Malic acid,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E297,Fumaric acid,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E300,Ascorbic acid,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E301,Sodium ascorbate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E302,Calcium ascorbate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E304,Fatty acid esters of ascorbic acid,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E306,Tocopherols,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E307,Alpha-tocopherol,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E308,Gamma-tocopherol,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E309,Delta-tocopherol,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E310,Propyl gallate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E315,Erythorbic acid,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E316,Sodium erythorbate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E319,Tertiary-butyl hydroquinone (TBHQ),UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E320,Butylated hydroxyanisole (BHA),UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E321,Butylated hydroxytoluene (BHT),UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E322,Lecithins,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E325,Sodium lactate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E326,Potassium lactate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E327,Calcium lactate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E330,Citric acid,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E331,Sodium citrates,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E332,Potassium citrates,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E333,Calcium citrates,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E334,Tartaric acid (L-(+)),UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E335,Sodium tartrates,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E336,Potassium tartrates,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E337,Sodium potassium tartrate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E338,Phosphoric acid,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E339,Sodium phosphates,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E340,Potassium phosphates,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E341,Calcium phosphates,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E343,Magnesium phosphates,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E350,Sodium malates,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E351,Potassium malate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E352,Calcium malates,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E353,Metatartaric acid,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E354,Calcium tartrate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E355,Adipic acid,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E356,Sodium adipate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E357,Potassium adipate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E363,Succinic acid,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E380,Triammonium citrate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E385,Calcium disodium ethylene diamine tetra-acetate; calcium disodium EDTA,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E392,Extracts of rosemary,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E400,Alginic acid,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E401,Sodium alginate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E402,Potassium alginate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E403,Ammonium alginate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E404,Calcium alginate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E405,"Propane-1,2-diol alginate",UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E406,Agar,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E407,Carrageenan,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E407A,Processed eucheuma seaweed,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E410,Locust bean gum; carob gum,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E412,Guar gum,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E413,Tragacanth,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E414,Acacia gum; gum arabic,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E415,Xanthan gum,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E416,Karaya gum,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E417,Tara gum,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E418,Gellan gum,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E420,(i) Sorbitol,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E421,Mannitol,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E422,Glycerol,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E423,Octenyl succinic acid modified gum Arabic,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E425,Konjac,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E426,Soybean hemicellulose,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E427,Cassia gum,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E432,Polyoxyethylene sorbitan monolaurate; Polysorbate 20,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E433,Polyoxyethylene sorbitan mono-oleate; Polysorbate 80,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E434,Polyoxyethylene sorbitan monopalmitate; Polysorbate 40,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E435,Polyoxyethylene sorbitan monostearate; Polysorbate 60,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E436,Polyoxyethylene sorbitan tristearate; Polysorbate 65,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E440,Pectins,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E442,Ammonium phosphatides,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E444,Sucrose acetate isobutyrate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E445,Glycerol esters of wood rosins,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E450,Diphosphates,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E451,Triphosphates,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E452,Polyphosphates,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E459,Beta-cyclodextrin,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E460,Cellulose,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E461,Methyl cellulose,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E462,Ethyl cellulose,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E463,Hydroxypropyl cellulose,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E464,Hydroxypropyl methyl cellulose,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E465,Ethyl methyl cellulose,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E466,Carboxy methyl cellulose,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E468,Crosslinked sodium carboxy methyl cellulose,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E469,Enzymatically hydrolysed carboxy methyl cellulose,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E470A,"Sodium, potassium and calcium salts of fatty acids",UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E470B,Magnesium salts of fatty acids,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E471,Mono- and diglycerides of fatty acids,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E472A,Acetic acid esters of mono- and diglycerides of fatty acids,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E472B,Lactic acid esters of mono- and diglycerides of fatty acids,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E472C,Citric acid esters of mono- and diglycerides of fatty acids,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E472D,Tartaric acid esters of mono- and diglycerides of fatty acids,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E472E,Mono- and diacetyltartaric acid esters of mono- and diglycerides of fatty acids,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E472F,Mixed acetic and tartaric acid esters of mono- and diglycerides of fatty acids,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E473,Sucrose esters of fatty acids,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E474,Sucroglycerides,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E475,Polyglycerol esters of fatty acids,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E476,Polyglycerol polyricinoleate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E477,"Propane-1,2-diol esters of fatty acids",UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E479B,Thermally oxidised soya bean oil interacted with mono­ and diglycerides of fatty acids,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E481,Sodium stearoyl-2-lactylate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E482,Calcium stearoyl-2-lactylate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E483,Stearyl tartrate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E491,Sorbitan monostearate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E492,Sorbitan tristearate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E493,Sorbitan monolaurate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E494,Sorbitan monooleate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E495,Sorbitan monopalmitate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E499,Stigmasterol-rich plant sterols,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E500,Sodium carbonates,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E501,Potassium carbonates,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E503,Ammonium carbonates,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E504,Magnesium carbonates,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E507,Hydrochloric acid,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E508,Potassium chloride,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E509,Calcium chloride,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E511,Magnesium chloride,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E512,Stannous chloride,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E513,Sulphuric acid,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E514,Sodium sulphates,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E515,Potassium sulphates,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E516,Calcium sulphate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E517,Ammonium sulphate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E520,Aluminium sulphate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E521,Aluminium sodium sulphate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E522,Aluminium potassium sulphate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E523,Aluminium ammonium sulphate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E524,Sodium hydroxide,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E525,Potassium hydroxide,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E526,Calcium hydroxide,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E527,Ammonium hydroxide,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E528,Magnesium hydroxide,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E529,Calcium oxide,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E530,Magnesium oxide,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E535,Sodium ferrocyanide,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E536,Potassium ferrocyanide,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E538,Calcium ferrocyanide,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E541,Sodium aluminium phosphate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E551,Silicon dioxide,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E552,Calcium silicate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E553A,(i) Magnesium silicate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E553B,Talc,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E554,Sodium aluminium silicate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E555,Potassium aluminium silicate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E570,Fatty acids,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E574,Gluconic acid,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E575,Glucono delta-lactone,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E576,Sodium gluconate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E577,Potassium gluconate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E578,Calcium gluconate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E579,Ferrous gluconate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E585,Ferrous lactate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E586,4-Hexylresorcinol,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E620,Glutamic acid,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E621,Monosodium glutamate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E622,Monopotassium glutamate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E623,Calcium diglutamate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E624,Monoammonium glutamate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E625,Magnesium diglutamate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E626,Guanylic acid,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E627,Disodium guanylate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E628,Dipotassium guanylate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E629,Calcium guanylate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E630,lnosinic acid,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E631,Disodium inosinate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E632,Dipotassium inosinate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E633,Calcium inosinate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E634,Calcium 5’-ribonucleotides,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E635,Disodium 5’-ribonucleotides,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E640,Glycine and its sodium salt,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E641,L-leucine,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E650,Zinc acetate,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E900,Dimethylpolysiloxane,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E901,"Beeswax, white and yellow",UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E902,Candelilla wax,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E903,Carnauba wax,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E904,Shellac,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E905,Microcrystalline wax,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E907,Hydrogenated Poly-1-Decene,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E914,Oxidised Polyethylene wax,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E920,L-Cysteine,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E927B,Carbamide,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E938,Argon,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E939,Helium,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E941,Nitrogen,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E942,Nitrous oxide,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E943A,Butane,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E943B,Iso-butane,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E944,Propane,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E948,Oxygen,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E949,Hydrogen,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E950,Acesulfame K,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E951,Aspartame,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E952,Cyclamic acid and its Na and Ca salts,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E953,lsomalt,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E954,"Saccharin and its Na, K and Ca salts",UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E955,Sucralose,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E957,Thaumatin,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E959,Neohesperidine DC,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E960A,Steviol glycosides from stevia,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E960B,Steviol glycosides from fermentation,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E960C,Enzymatically produced steviol glycosides,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E961,Neotame,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E962,Salt of aspartame-acesulfame,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E964,Polyglycitol syrup,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E965,(i) Maltitol,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E966,Lactitol,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E967,Xylitol,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E968,Erythritol,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E969,Advantame,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers
+E999,Quillaia extract,UK Food Standards Agency,https://www.gov.uk/government/publications/approved-additives-and-e-numbers/approved-additives-and-e-numbers

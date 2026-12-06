@@ -44,3 +44,7 @@ Thumbs.db
 # Curated knowledge base sources
 !data/sources/general-ingredients.csv
 !data/sources/classification-overrides.csv
+
+# Official identity reference and source documentation
+!data/sources/official-additive-names.csv
+!data/sources/SOURCES.md
