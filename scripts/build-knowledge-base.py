@@ -1,4 +1,4 @@
-﻿import csv
+import csv
 import json
 import re
 import hashlib
@@ -295,6 +295,36 @@ def save_json(path, data):
 def main():
 
     records, review_items = build_knowledge_base()
+
+    import runpy
+
+    enrichment = runpy.run_path(
+        str(ROOT / "scripts" / "enrich-additive-names.py")
+    )
+
+    records, rejected_names = enrichment["enrich_records"](
+        records
+    )
+
+    OUTPUT.mkdir(parents=True, exist_ok=True)
+
+    save_json(
+        OUTPUT / "official-name-conflicts.json",
+        rejected_names
+    )
+
+    named_codes = {
+        code
+        for record in records
+        for code in record["e_numbers"]
+        if record["ingredient_name"] != code
+    }
+
+    review_items = [
+        item
+        for item in review_items
+        if item["e_code"] not in named_codes
+    ]
 
     total_terms = validate_records(records)
 
