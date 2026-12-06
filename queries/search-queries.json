@@ -1,8 +1,8 @@
 {
   "exact_ingredient_lookup": {
-    "index": "knowledge-base",
+    "index": "knowledge-base-v1",
     "body": {
-      "size": 10,
+      "size": 2,
       "query": {
         "bool": {
           "should": [
@@ -24,11 +24,12 @@
           ],
           "minimum_should_match": 1
         }
-      }
+      },
+      "track_total_hits": true
     }
   },
   "ingredient_text_search": {
-    "index": "knowledge-base",
+    "index": "knowledge-base-v1",
     "body": {
       "query": {
         "match": {
@@ -38,7 +39,7 @@
     }
   },
   "ingredients_by_classification": {
-    "index": "knowledge-base",
+    "index": "knowledge-base-v1",
     "body": {
       "query": {
         "term": {
@@ -48,7 +49,7 @@
     }
   },
   "ingredients_requiring_verification": {
-    "index": "knowledge-base",
+    "index": "knowledge-base-v1",
     "body": {
       "query": {
         "term": {
@@ -156,8 +157,20 @@
     "index": "products",
     "body": {
       "query": {
-        "term": {
-          "ingredients": "{{ingredient}}"
+        "bool": {
+          "should": [
+            {
+              "term": {
+                "ingredients": "{{ingredient}}"
+              }
+            },
+            {
+              "term": {
+                "additives": "{{ingredient}}"
+              }
+            }
+          ],
+          "minimum_should_match": 1
         }
       }
     }
@@ -173,6 +186,129 @@
               "flagged_ingredients.name": "{{ingredient}}"
             }
           }
+        }
+      }
+    }
+  },
+  "ingredient_search": {
+    "index": "knowledge-base-v1",
+    "body": {
+      "size": 20,
+      "track_total_hits": true,
+      "query": {
+        "bool": {
+          "should": [
+            {
+              "term": {
+                "ingredient_name": {
+                  "value": "{{query}}",
+                  "boost": 5
+                }
+              }
+            },
+            {
+              "term": {
+                "aliases": {
+                  "value": "{{query}}",
+                  "boost": 4
+                }
+              }
+            },
+            {
+              "term": {
+                "e_numbers": {
+                  "value": "{{query}}",
+                  "boost": 6
+                }
+              }
+            },
+            {
+              "match": {
+                "ingredient_name.text": {
+                  "query": "{{query}}",
+                  "boost": 2
+                }
+              }
+            }
+          ],
+          "minimum_should_match": 1
+        }
+      }
+    }
+  },
+  "unified_product_search": {
+    "index": "products",
+    "body": {
+      "size": 20,
+      "track_total_hits": true,
+      "query": {
+        "bool": {
+          "should": [
+            {
+              "term": {
+                "barcode": {
+                  "value": "{{query}}",
+                  "boost": 10
+                }
+              }
+            },
+            {
+              "multi_match": {
+                "query": "{{query}}",
+                "fields": [
+                  "product_name^4",
+                  "brand^2",
+                  "ingredients_text"
+                ]
+              }
+            }
+          ],
+          "minimum_should_match": 1
+        }
+      }
+    }
+  },
+  "products_requiring_verification": {
+    "index": "products",
+    "body": {
+      "query": {
+        "bool": {
+          "should": [
+            {
+              "term": {
+                "requires_verification": true
+              }
+            },
+            {
+              "terms": {
+                "halal_status": [
+                  "MUSHBOOH",
+                  "NEEDS_VERIFICATION"
+                ]
+              }
+            }
+          ],
+          "minimum_should_match": 1
+        }
+      }
+    }
+  },
+  "products_with_unknown_ingredients": {
+    "index": "products",
+    "body": {
+      "query": {
+        "exists": {
+          "field": "unknown_ingredients"
+        }
+      }
+    }
+  },
+  "real_products_only": {
+    "index": "products",
+    "body": {
+      "query": {
+        "term": {
+          "is_test_data": false
         }
       }
     }
