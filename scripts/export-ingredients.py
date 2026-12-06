@@ -1,44 +1,31 @@
+﻿import os
 import json
-import os
 import hashlib
 from pathlib import Path
-from datetime import datetime, timezone
 from collections import Counter
+from datetime import datetime, timezone
 
 from dotenv import load_dotenv
 from elasticsearch import Elasticsearch
 from elasticsearch.helpers import scan
 
+ROOT = Path(__file__).resolve().parent.parent
+OUTPUT = ROOT / "output"
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
+load_dotenv(ROOT / ".env")
 
-load_dotenv(PROJECT_ROOT / ".env")
-
-ELASTICSEARCH_URL = os.getenv(
+URL = os.getenv(
     "ELASTICSEARCH_URL",
     "http://127.0.0.1:9200"
 )
 
-INDEX_NAME = os.getenv(
+INDEX = os.getenv(
     "KNOWLEDGE_BASE_INDEX",
-    "knowledge-base"
+    "knowledge-base-v1"
 )
-
-OUTPUT_DIR = PROJECT_ROOT / "output"
-
-BLOOM_FILE = OUTPUT_DIR / "halal_ingredients.json"
-
-REFERENCE_FILE = OUTPUT_DIR / "ingredient-reference.json"
-
-FLAGGED_CLASSIFICATIONS = {
-    "HARAM",
-    "MUSHBOOH",
-    "NEEDS_VERIFICATION"
-}
 
 
 def normalize(value):
-
     return value.strip().lower()
 
 
@@ -60,234 +47,146 @@ def connect_elasticsearch():
     if ca_cert:
         options["ca_certs"] = ca_cert
 
-    client = Elasticsearch(
-        ELASTICSEARCH_URL,
-        **options
-    )
+    client = Elasticsearch(URL, **options)
 
     if not client.ping():
         client.close()
-        raise ConnectionError(
-            "Cannot connect to Elasticsearch."
-        )
-
-    print("Connected to Elasticsearch successfully.")
+        raise ConnectionError("Elasticsearch is not available.")
 
     return client
 
 
 def fetch_ingredients(client):
 
-    ingredients = []
+    records = []
 
-    documents = scan(
+    for hit in scan(
         client,
-        index=INDEX_NAME,
-        query={
-            "query": {
-                "match_all": {}
-            }
-        },
+        index=INDEX,
+        query={"query": {"match_all": {}}},
         size=500
-    )
+    ):
 
-    for document in documents:
+        record = dict(hit["_source"])
 
-        ingredients.append(document["_source"])
+        record.pop("updated_at", None)
 
-    if not ingredients:
+        records.append(record)
+
+    if not records:
         raise ValueError("Knowledge base is empty.")
 
-    print(
-        f"Retrieved {len(ingredients)} ingredients."
-    )
+    records.sort(key=lambda row: row["ingredient_id"])
 
-    return ingredients
+    return records
 
 
-def get_ingredient_terms(ingredient):
+def build_export(records):
 
-    terms = (
-        [ingredient["ingredient_name"]]
-        + ingredient.get("aliases", [])
-        + ingredient.get("e_numbers", [])
-    )
-
-    return {
-        normalize(term)
-        for term in terms
-        if normalize(term)
-    }
-
-
-def build_export_data(ingredients):
-
+    owners = {}
+    counts = Counter()
     flagged_terms = set()
 
-    known_terms = {}
+    for record in records:
 
-    classification_counts = Counter()
+        ingredient_id = record["ingredient_id"]
+        classification = record["classification"]
 
-    for ingredient in ingredients:
+        counts[classification] += 1
 
-        classification = ingredient["classification"]
-
-        classification_counts[classification] += 1
-
-        terms = get_ingredient_terms(ingredient)
-
-        reference = {
-            "ingredient_id": ingredient["ingredient_id"],
-            "ingredient_name": ingredient["ingredient_name"],
-            "classification": classification,
-            "origin": ingredient.get("origin", "unknown"),
-            "reason": ingredient.get("reason", ""),
-            "evidence": ingredient.get("evidence", []),
-            "requires_verification": ingredient.get(
-                "requires_verification", True
-            ),
-            "is_verified": ingredient.get(
-                "is_verified", False
-            )
-        }
+        terms = (
+            [record["ingredient_name"]]
+            + record.get("aliases", [])
+            + record.get("e_numbers", [])
+        )
 
         for term in terms:
 
-            if term in known_terms:
+            term = normalize(term)
 
-                if (
-                    known_terms[term]["ingredient_id"]
-                    != ingredient["ingredient_id"]
-                ):
-                    raise ValueError(
-                        f"Conflicting ingredient term: {term}"
-                    )
+            if not term:
+                raise ValueError("Empty lookup term.")
 
-            known_terms[term] = reference
+            if term in owners and owners[term] != ingredient_id:
+                raise ValueError(f"Conflicting term: {term}")
+
+            owners[term] = ingredient_id
 
             if (
-                classification in FLAGGED_CLASSIFICATIONS
-                or reference["requires_verification"]
+                classification != "HALAL"
+                or record.get("requires_verification", True)
             ):
                 flagged_terms.add(term)
 
-    return (
-        sorted(flagged_terms),
-        known_terms,
-        classification_counts
-    )
+    known_terms = sorted(owners)
 
-
-def calculate_version(flagged_terms, known_terms):
-
-    content = {
-        "flagged_terms": flagged_terms,
-        "known_terms": known_terms
-    }
-
-    serialized = json.dumps(
-        content,
-        sort_keys=True,
-        ensure_ascii=False
-    )
-
-    return hashlib.sha256(
-        serialized.encode("utf-8")
+    version = hashlib.sha256(
+        json.dumps(
+            records,
+            sort_keys=True,
+            ensure_ascii=False
+        ).encode("utf-8")
     ).hexdigest()
 
+    metadata = {
+        "knowledge_base_version": version,
+        "index": INDEX,
+        "exported_at": datetime.now(
+            timezone.utc
+        ).isoformat(),
+        "total_ingredients": len(records),
+        "total_known_terms": len(known_terms),
+        "total_flagged_terms": len(flagged_terms),
+        "classification_counts": dict(counts),
+        "bloom_filter_scope": "ALL_KNOWN_TERMS"
+    }
 
-def save_json(file_path, data):
+    return known_terms, metadata
 
-    temporary_file = file_path.with_suffix(".tmp")
 
-    with open(
-        temporary_file,
-        "w",
-        encoding="utf-8"
-    ) as file:
+def save_json(path, data):
 
-        json.dump(
+    temporary = path.with_suffix(".tmp")
+
+    temporary.write_text(
+        json.dumps(
             data,
-            file,
             indent=2,
-            ensure_ascii=False,
-            sort_keys=True
-        )
+            ensure_ascii=False
+        ) + "\n",
+        encoding="utf-8"
+    )
 
-    temporary_file.replace(file_path)
+    temporary.replace(path)
 
-    print(f"Exported: {file_path.name}")
+    print(f"Exported: {path.name}")
 
 
 def main():
 
-    OUTPUT_DIR.mkdir(
-        parents=True,
-        exist_ok=True
-    )
+    OUTPUT.mkdir(parents=True, exist_ok=True)
 
     client = connect_elasticsearch()
 
     try:
-        ingredients = fetch_ingredients(client)
+        records = fetch_ingredients(client)
     finally:
         client.close()
 
-    flagged_terms, known_terms, counts = (
-        build_export_data(ingredients)
-    )
+    known_terms, metadata = build_export(records)
 
-    version = calculate_version(
-        flagged_terms,
+    save_json(
+        OUTPUT / "known-ingredient-terms.json",
         known_terms
     )
 
-    reference_data = {
-        "knowledge_base_version": version,
-        "exported_at": datetime.now(
-            timezone.utc
-        ).isoformat(),
-        "total_ingredients": len(ingredients),
-        "total_known_terms": len(known_terms),
-        "total_flagged_terms": len(flagged_terms),
-        "classification_counts": dict(counts),
-        "flagged_terms": flagged_terms,
-        "known_terms": known_terms
-    }
-
     save_json(
-        BLOOM_FILE,
-        flagged_terms
-    )
-
-    save_json(
-        REFERENCE_FILE,
-        reference_data
+        OUTPUT / "knowledge-base-metadata.json",
+        metadata
     )
 
     print("\nExport Summary")
-
-    print("-" * 45)
-
-    print(
-        f"Total ingredients: {len(ingredients)}"
-    )
-
-    print(
-        f"Total known terms: {len(known_terms)}"
-    )
-
-    print(
-        f"Total flagged terms: {len(flagged_terms)}"
-    )
-
-    print("\nClassification distribution:")
-
-    for classification, count in sorted(counts.items()):
-
-        print(f"{classification}: {count}")
-
-    print(f"\nKnowledge base version: {version}")
+    print(json.dumps(metadata, indent=2))
 
     print("\nIngredient export completed successfully.")
 
