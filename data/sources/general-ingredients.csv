@@ -1,0 +1,9 @@
+﻿ingredient_name,aliases,classification,origin,requires_verification,reason,source,source_url
+pork,swine meat|pig meat,HARAM,animal,false,Pig-derived meat is prohibited under halal dietary rules.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+lard,pork fat|pig fat,HARAM,animal,false,Fat obtained from pigs is prohibited.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+porcine gelatin,pork gelatin|pig gelatin,HARAM,animal,false,Gelatin explicitly derived from pigs.,IFANCA,https://ifanca.org/resources/frequently-asked-questions-spring-2002/
+rennet,rennet enzyme,MUSHBOOH,variable,true,Classification depends on the enzyme source.,IFANCA,https://ifanca.org/faqs/isnt-all-cheese-halal/
+whey,,MUSHBOOH,variable,true,Classification depends on cheese production and enzyme source.,IFANCA,https://ifanca.org/resources/halal-dairy-ingredients-now-available-for-muslim-food/
+enzymes,,MUSHBOOH,variable,true,Enzymes may have microbial or animal origins.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+natural flavors,natural flavour|natural flavor|natural flavours,MUSHBOOH,variable,true,Flavor ingredients and processing carriers require source verification.,IFANCA,https://ifanca.org/resources/another-warning-dont-ignore-flavors-in-your-food/
+artificial flavors,artificial flavour|artificial flavor|artificial flavours,MUSHBOOH,variable,true,Flavor formulations and carriers require verification.,IFANCA,https://ifanca.org/resources/another-warning-dont-ignore-flavors-in-your-food/

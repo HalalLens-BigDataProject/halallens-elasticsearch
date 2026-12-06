@@ -40,3 +40,7 @@ Thumbs.db
 # Licensed knowledge base reference sources
 !data/sources/e-number-halal-status.csv
 !data/sources/e-number-source.md
+
+# Curated knowledge base sources
+!data/sources/general-ingredients.csv
+!data/sources/classification-overrides.csv
