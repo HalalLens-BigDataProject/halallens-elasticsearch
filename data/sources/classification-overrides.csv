@@ -1,4 +1,5 @@
-﻿e_code,ingredient_name,aliases,classification,origin,requires_verification,reason,source,source_url
+e_code,ingredient_name,aliases,classification,origin,requires_verification,reason,source,source_url
 E422,glycerol,glycerin|glycerine,MUSHBOOH,variable,true,Glycerol classification depends on its production source.,IFANCA,https://ifanca.org/resources/halal-shoppers-guide-to-ingredients/
 E441,gelatin,gelatine,MUSHBOOH,animal,true,Gelatin requires verification of the animal source and production process.,IFANCA,https://ifanca.org/resources/frequently-asked-questions-spring-2002/
 E471,mono and diglycerides,mono- and diglycerides of fatty acids|mono and diglycerides of fatty acids,MUSHBOOH,variable,true,Mono and diglycerides can originate from vegetable or animal fats.,IFANCA,https://ifanca.org/resources/understanding-mono-and-diglycerides/
+E120,cochineal,carmine|carmines|carminic acid,HARAM,insect,true,Insect-derived colour classified as haram by the imported reference. Religious opinions may differ.,HalalLens,https://halallens.no/en/ingredients/e-120

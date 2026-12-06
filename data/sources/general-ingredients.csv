@@ -1,4 +1,4 @@
-﻿ingredient_name,aliases,classification,origin,requires_verification,reason,source,source_url
+ingredient_name,aliases,classification,origin,requires_verification,reason,source,source_url
 pork,swine meat|pig meat,HARAM,animal,false,Pig-derived meat is prohibited under halal dietary rules.,IFANCA,https://ifanca.org/faqs/what-is-halal/
 lard,pork fat|pig fat,HARAM,animal,false,Fat obtained from pigs is prohibited.,IFANCA,https://ifanca.org/faqs/what-is-halal/
 porcine gelatin,pork gelatin|pig gelatin,HARAM,animal,false,Gelatin explicitly derived from pigs.,IFANCA,https://ifanca.org/resources/frequently-asked-questions-spring-2002/
@@ -7,3 +7,63 @@ whey,,MUSHBOOH,variable,true,Classification depends on cheese production and enz
 enzymes,,MUSHBOOH,variable,true,Enzymes may have microbial or animal origins.,IFANCA,https://ifanca.org/faqs/what-is-halal/
 natural flavors,natural flavour|natural flavor|natural flavours,MUSHBOOH,variable,true,Flavor ingredients and processing carriers require source verification.,IFANCA,https://ifanca.org/resources/another-warning-dont-ignore-flavors-in-your-food/
 artificial flavors,artificial flavour|artificial flavor|artificial flavours,MUSHBOOH,variable,true,Flavor formulations and carriers require verification.,IFANCA,https://ifanca.org/resources/another-warning-dont-ignore-flavors-in-your-food/
+sugar,sucrose,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+wheat,,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+wheat flour,,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+rice,,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+rice flour,,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+oats,,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+barley,,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+corn,maize,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+corn flour,maize flour,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+corn starch,cornstarch|maize starch,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+rye,,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+potato,potatoes,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+tomato,tomatoes,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+carrot,carrots,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+onion,onions,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+garlic,,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+apple,apples,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+banana,bananas,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+orange,oranges,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+strawberry,strawberries,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+grape,grapes,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+lemon,lemons,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+date,dates,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+mango,mangoes,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+coconut,,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+almond,almonds,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+hazelnut,hazelnuts,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+walnut,walnuts,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+peanut,peanuts|groundnut,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+pistachio,pistachios,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+cashew,cashews,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+sesame,sesame seeds,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+soybean,soybeans|soya bean,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+lentil,lentils,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+chickpea,chickpeas,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+olive oil,,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+sunflower oil,,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+rapeseed oil,,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+palm oil,,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+coconut oil,,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+soybean oil,soya oil,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+cocoa,,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+cocoa butter,,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+cocoa mass,cocoa paste,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+vanilla,,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+cinnamon,,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+black pepper,,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+turmeric,,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+peppermint,,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+chamomile,camomile,HALAL,plant,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+water,aqua,HALAL,mineral,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+salt,table salt,HALAL,mineral,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+milk,cow milk|cow's milk,HALAL,animal,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/resources/milk-a-choice-beverage/
+egg,eggs,HALAL,animal,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+honey,,HALAL,animal,false,Generally permissible in its pure form. Added substances and processing may require verification.,IFANCA,https://ifanca.org/faqs/what-is-halal/
+beef,,MUSHBOOH,variable,true,The production method or ingredient source requires verification.,IFANCA,https://ifanca.org/resources/halal-shoppers-guide-to-ingredients/
+chicken,,MUSHBOOH,variable,true,The production method or ingredient source requires verification.,IFANCA,https://ifanca.org/resources/halal-shoppers-guide-to-ingredients/
+lamb,,MUSHBOOH,variable,true,The production method or ingredient source requires verification.,IFANCA,https://ifanca.org/resources/halal-shoppers-guide-to-ingredients/
+animal fat,,MUSHBOOH,variable,true,The production method or ingredient source requires verification.,IFANCA,https://ifanca.org/resources/halal-shoppers-guide-to-ingredients/
+vanilla extract,,MUSHBOOH,variable,true,The production method or ingredient source requires verification.,IFANCA,https://ifanca.org/resources/halal-shoppers-guide-to-ingredients/
