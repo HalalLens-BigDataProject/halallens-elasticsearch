@@ -1,0 +1,44 @@
+﻿{
+  "settings": {
+    "number_of_shards": 1,
+    "number_of_replicas": 0
+  },
+  "mappings": {
+    "dynamic": "strict",
+    "properties": {
+      "run_id": {"type": "keyword"},
+      "experiment_id": {"type": "keyword"},
+      "strategy": {"type": "keyword"},
+      "evaluation_type": {"type": "keyword"},
+      "knowledge_base_version": {"type": "keyword"},
+      "dataset_size": {"type": "long"},
+      "known_terms_count": {"type": "long"},
+      "query_count": {"type": "long"},
+      "true_positives": {"type": "long"},
+      "true_negatives": {"type": "long"},
+      "false_positives": {"type": "long"},
+      "false_negatives": {"type": "long"},
+      "target_false_positive_rate": {"type": "double"},
+      "theoretical_false_positive_rate": {"type": "double"},
+      "observed_false_positive_rate": {"type": "double"},
+      "false_negative_rate": {"type": "double"},
+      "accuracy": {"type": "double"},
+      "bit_size": {"type": "long"},
+      "hash_functions": {"type": "integer"},
+      "fill_ratio": {"type": "double"},
+      "memory_bytes": {"type": "long"},
+      "build_time_ms": {"type": "double"},
+      "lookup_time_ms": {"type": "double"},
+      "total_time_ms": {"type": "double"},
+      "average_latency_ms": {"type": "double"},
+      "throughput_per_second": {"type": "double"},
+      "elasticsearch_requests": {"type": "long"},
+      "avoided_requests": {"type": "long"},
+      "request_reduction_rate": {"type": "double"},
+      "repetition": {"type": "integer"},
+      "random_seed": {"type": "long"},
+      "is_test_data": {"type": "boolean"},
+      "evaluated_at": {"type": "date"}
+    }
+  }
+}

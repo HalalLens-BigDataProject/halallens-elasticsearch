@@ -1,0 +1,29 @@
+﻿{
+  "settings": {
+    "number_of_shards": 1,
+    "number_of_replicas": 0
+  },
+  "mappings": {
+    "dynamic": "strict",
+    "properties": {
+      "window_start": {
+        "type": "date"
+      },
+      "window_end": {
+        "type": "date"
+      },
+      "ingredient_name": {
+        "type": "keyword"
+      },
+      "classification": {
+        "type": "keyword"
+      },
+      "occurrence_count": {
+        "type": "long"
+      },
+      "processed_at": {
+        "type": "date"
+      }
+    }
+  }
+}
