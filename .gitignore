@@ -37,3 +37,6 @@ output/*
 # Operating system
 .DS_Store
 Thumbs.db
+# Licensed knowledge base reference sources
+!data/sources/e-number-halal-status.csv
+!data/sources/e-number-source.md
