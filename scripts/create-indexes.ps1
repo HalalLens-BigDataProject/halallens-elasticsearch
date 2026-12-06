@@ -1,5 +1,7 @@
-param(
-    [string]$ElasticsearchUrl = "http://127.0.0.1:9200"
+﻿param(
+    [string]$ElasticsearchUrl = "http://127.0.0.1:9200",
+
+    [string]$KnowledgeBaseIndex = "knowledge-base-v1"
 )
 
 $ErrorActionPreference = "Stop"
@@ -9,12 +11,20 @@ $ElasticsearchUrl = $ElasticsearchUrl.TrimEnd("/")
 
 $indexes = @(
     @{
-        Name = "knowledge-base"
+        Name = $KnowledgeBaseIndex
         Mapping = "mappings/knowledge-base-mapping.json"
     },
     @{
         Name = "products"
         Mapping = "mappings/products-mapping.json"
+    },
+    @{
+        Name = "bloom-evaluation"
+        Mapping = "mappings/bloom-evaluation-mapping.json"
+    },
+    @{
+        Name = "flagged-ingredients-5m"
+        Mapping = "mappings/flagged-ingredients-mapping.json"
     }
 )
 
@@ -37,6 +47,8 @@ foreach ($index in $indexes) {
 
     Write-Host "`nChecking index: $indexName"
 
+    $mapping = Get-Content $mappingPath -Raw -Encoding UTF8
+
     $statusCode = curl.exe -sS -o NUL -w "%{http_code}" `
         --head "$ElasticsearchUrl/$indexName"
 
@@ -45,8 +57,24 @@ foreach ($index in $indexes) {
     }
 
     if ($statusCode -eq "200") {
-        Write-Host "Index already exists: $indexName" `
-            -ForegroundColor Yellow
+
+        $mappingObject = $mapping | ConvertFrom-Json
+
+        $mappingBody = $mappingObject.mappings |
+            ConvertTo-Json -Depth 100 -Compress
+
+        $response = Invoke-RestMethod `
+            -Uri "$ElasticsearchUrl/$indexName/_mapping" `
+            -Method Put `
+            -ContentType "application/json" `
+            -Body $mappingBody
+
+        if (-not $response.acknowledged) {
+            throw "Mapping update failed: $indexName"
+        }
+
+        Write-Host "Mapping synchronized: $indexName" `
+            -ForegroundColor Green
 
         continue
     }
@@ -55,21 +83,20 @@ foreach ($index in $indexes) {
         throw "Unexpected HTTP status: $statusCode"
     }
 
-    $mapping = Get-Content $mappingPath -Raw -Encoding UTF8
-
     $response = Invoke-RestMethod `
         -Uri "$ElasticsearchUrl/$indexName" `
         -Method Put `
         -ContentType "application/json" `
         -Body $mapping
 
-    if ($response.acknowledged -and $response.shards_acknowledged) {
-        Write-Host "Index created successfully: $indexName" `
-            -ForegroundColor Green
+    if (-not $response.acknowledged -or `
+        -not $response.shards_acknowledged) {
+
+        throw "Index creation failed: $indexName"
     }
-    else {
-        throw "Index creation was not fully acknowledged: $indexName"
-    }
+
+    Write-Host "Index created: $indexName" `
+        -ForegroundColor Green
 }
 
 Write-Host "`nIndex setup completed." -ForegroundColor Green
