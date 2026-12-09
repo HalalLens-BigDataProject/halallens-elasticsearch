@@ -1,4 +1,4 @@
-﻿import json
+import json
 
 from pathlib import Path
 from collections import Counter
@@ -7,7 +7,6 @@ from urllib.error import HTTPError
 
 BASE_URL = "http://127.0.0.1:9200"
 
-SOURCE_INDEX = "knowledge-base-v3"
 TARGET_INDEX = "knowledge-base-v4"
 
 EXPECTED_RECORDS = 3480
@@ -125,21 +124,10 @@ assert not index_exists(TARGET_INDEX), (
     "No existing index was modified."
 )
 
-original = request(
-    "GET",
-    "/" + SOURCE_INDEX
-)[SOURCE_INDEX]
-
-settings = original["settings"]["index"]
-
-mapping = {
-    "settings": {
-        "number_of_shards": 1,
-        "number_of_replicas": 0,
-        "analysis": settings.get("analysis", {})
-    },
-    "mappings": original["mappings"]
-}
+mapping = json.loads(
+    Path("mappings/knowledge-base-mapping.json")
+    .read_text(encoding="utf-8-sig")
+)
 
 response = request(
     "PUT",
@@ -272,6 +260,8 @@ summary = {
     "conflicting_lookup_terms": 0
 }
 
+Path("output/analysis").mkdir(parents=True, exist_ok=True)
+
 Path(
     "output/analysis/v4-elasticsearch-validation.json"
 ).write_text(
@@ -281,18 +271,5 @@ Path(
 
 print("\nElasticsearch validation:")
 print(json.dumps(summary, indent=2))
-
-for index in [
-    "knowledge-base-v1",
-    "knowledge-base-v3",
-    "knowledge-base-v4"
-]:
-
-    count = request(
-        "GET",
-        "/" + index + "/_count"
-    )["count"]
-
-    print(index, ":", count)
 
 print("\nKnowledge Base V4 loaded and validated successfully.")

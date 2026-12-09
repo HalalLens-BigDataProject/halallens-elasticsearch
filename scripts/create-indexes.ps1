@@ -1,4 +1,4 @@
-﻿param(
+param(
     [string]$ElasticsearchUrl = "http://127.0.0.1:9200",
 
     [string]$KnowledgeBaseIndex = "knowledge-base-v1"
@@ -15,7 +15,7 @@ $indexes = @(
         Mapping = "mappings/knowledge-base-mapping.json"
     },
     @{
-        Name = "products"
+        Name = "products-v4"
         Mapping = "mappings/products-mapping.json"
     },
     @{

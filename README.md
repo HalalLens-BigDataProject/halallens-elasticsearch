@@ -605,8 +605,8 @@ destinations for the final dataset.
 
 ## V4 Deployment and Reproduction
 
-The V4 loader requires the V3 index and the prepared local
-data/processed/knowledge-base-v4.json snapshot.
+The V4 loader uses the included knowledge base snapshot
+and mapping directly. Historical indexes are not required.
 
 Run:
 
@@ -615,8 +615,8 @@ Run:
 The loader validates all records and refuses to overwrite an
 existing V4 index.
 
-The prepared V4 snapshot is currently retained locally pending
-review of combined source redistribution requirements.
+The V4 snapshot is included in the repository.
+See DATA_LICENSE.md for licensing and attribution requirements.
 
 The development scripts require historical indexes, taxonomy
 snapshots and intermediate frequency analysis files.
@@ -644,6 +644,74 @@ results/figures.
 - Mean processing latency is not total streaming execution time.
 - The final replay used local Spark execution.
 - The system does not provide official halal certification.
+
+
+
+## Quick Start - Final V4
+
+Start Elasticsearch before running these commands
+from the repository root:
+
+    python -m pip install -r requirements.txt
+    python scripts/load-knowledge-base-v4.py
+    powershell -ExecutionPolicy Bypass -File scripts/create-indexes.ps1 -KnowledgeBaseIndex knowledge-base-v4
+
+Verify the knowledge base:
+
+    curl.exe http://localhost:9200/knowledge-base-v4/_count
+
+Expected knowledge base records: 3480.
+
+The product index is populated by the Spark classification pipeline.
+On a fresh deployment it is initially empty.
+
+## Shard Configuration Evaluation
+
+The same 100,000 products were reindexed into three experimental
+indexes with identical mappings and different primary shard counts.
+
+Each query was measured 30 times after five warm-up executions.
+All six query types passed result-count and aggregation validation.
+
+### Mean Query Latency (ms)
+
+| Query | 1 Shard | 2 Shards | 4 Shards |
+|---|---:|---:|---:|
+| Barcode lookup | 5.5603 | 6.1713 | 6.3987 |
+| Full-text search | 7.8886 | 7.9647 | 8.3852 |
+| Classification filter | 6.9453 | 6.7870 | 8.4999 |
+| Nested search | 8.9809 | 9.4209 | 8.4976 |
+| Classification aggregation | 8.3341 | 7.7863 | 7.6477 |
+| Processing metrics aggregation | 10.8484 | 9.6581 | 8.6342 |
+
+### Storage and Reindexing
+
+| Metric | 1 Shard | 2 Shards | 4 Shards |
+|---|---:|---:|---:|
+| Storage (MiB) | 253.563 | 256.2452 | 259.6505 |
+| Reindex time (seconds) | 35.48 | 21.49 | 13.80 |
+
+### Selected Configuration
+
+One primary shard and zero replicas per index were selected
+for the current single-node development environment.
+
+One shard provides competitive search latency and lower storage
+overhead. Four shards performed better for several aggregation
+queries.
+
+Reindex times were measured once in sequential order and may
+be affected by caching and warm-up effects.
+
+The experiment does not establish multi-node scalability
+or high availability.
+
+Reproduce the experiment:
+
+    python scripts/benchmark-shards.py
+
+Results are available in results/evaluation/shard-benchmark.json
+and results/evaluation/shard-benchmark.csv.
 
 
 ## Academic Use

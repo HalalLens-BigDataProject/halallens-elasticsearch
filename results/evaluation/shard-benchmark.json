@@ -1,0 +1,206 @@
+{
+  "source_index": "products-v4",
+  "products": 100000,
+  "nodes": 1,
+  "replicas": 0,
+  "shard_counts": [
+    1,
+    2,
+    4
+  ],
+  "warmup_per_query": 5,
+  "repetitions_per_query": 30,
+  "random_seed": 42,
+  "request_cache_enabled": false,
+  "query_result_validation_passed": true,
+  "query_results": [
+    {
+      "shards": 1,
+      "query": "exact_barcode",
+      "repetitions": 30,
+      "mean_latency_ms": 5.5603,
+      "median_latency_ms": 5.5409,
+      "p95_latency_ms": 7.3022,
+      "mean_server_time_ms": 0.8
+    },
+    {
+      "shards": 1,
+      "query": "full_text_search",
+      "repetitions": 30,
+      "mean_latency_ms": 7.8886,
+      "median_latency_ms": 7.7326,
+      "p95_latency_ms": 10.569,
+      "mean_server_time_ms": 1.5333
+    },
+    {
+      "shards": 1,
+      "query": "classification_filter",
+      "repetitions": 30,
+      "mean_latency_ms": 6.9453,
+      "median_latency_ms": 6.7258,
+      "p95_latency_ms": 9.3046,
+      "mean_server_time_ms": 1.0333
+    },
+    {
+      "shards": 1,
+      "query": "nested_ingredient_search",
+      "repetitions": 30,
+      "mean_latency_ms": 8.9809,
+      "median_latency_ms": 8.8609,
+      "p95_latency_ms": 11.8611,
+      "mean_server_time_ms": 1.3
+    },
+    {
+      "shards": 1,
+      "query": "classification_aggregation",
+      "repetitions": 30,
+      "mean_latency_ms": 8.3341,
+      "median_latency_ms": 8.4951,
+      "p95_latency_ms": 10.1046,
+      "mean_server_time_ms": 3.4333
+    },
+    {
+      "shards": 1,
+      "query": "processing_metrics_aggregation",
+      "repetitions": 30,
+      "mean_latency_ms": 10.8484,
+      "median_latency_ms": 11.2748,
+      "p95_latency_ms": 13.7581,
+      "mean_server_time_ms": 6.0333
+    },
+    {
+      "shards": 2,
+      "query": "exact_barcode",
+      "repetitions": 30,
+      "mean_latency_ms": 6.1713,
+      "median_latency_ms": 5.7591,
+      "p95_latency_ms": 9.4438,
+      "mean_server_time_ms": 1.2333
+    },
+    {
+      "shards": 2,
+      "query": "full_text_search",
+      "repetitions": 30,
+      "mean_latency_ms": 7.9647,
+      "median_latency_ms": 8.1836,
+      "p95_latency_ms": 10.7964,
+      "mean_server_time_ms": 1.7333
+    },
+    {
+      "shards": 2,
+      "query": "classification_filter",
+      "repetitions": 30,
+      "mean_latency_ms": 6.787,
+      "median_latency_ms": 6.6786,
+      "p95_latency_ms": 8.8092,
+      "mean_server_time_ms": 1.3
+    },
+    {
+      "shards": 2,
+      "query": "nested_ingredient_search",
+      "repetitions": 30,
+      "mean_latency_ms": 9.4209,
+      "median_latency_ms": 9.225,
+      "p95_latency_ms": 12.2302,
+      "mean_server_time_ms": 1.8
+    },
+    {
+      "shards": 2,
+      "query": "classification_aggregation",
+      "repetitions": 30,
+      "mean_latency_ms": 7.7863,
+      "median_latency_ms": 7.8906,
+      "p95_latency_ms": 9.9115,
+      "mean_server_time_ms": 2.8333
+    },
+    {
+      "shards": 2,
+      "query": "processing_metrics_aggregation",
+      "repetitions": 30,
+      "mean_latency_ms": 9.6581,
+      "median_latency_ms": 9.6583,
+      "p95_latency_ms": 12.7471,
+      "mean_server_time_ms": 4.7
+    },
+    {
+      "shards": 4,
+      "query": "exact_barcode",
+      "repetitions": 30,
+      "mean_latency_ms": 6.3987,
+      "median_latency_ms": 5.8377,
+      "p95_latency_ms": 9.2564,
+      "mean_server_time_ms": 1.6333
+    },
+    {
+      "shards": 4,
+      "query": "full_text_search",
+      "repetitions": 30,
+      "mean_latency_ms": 8.3852,
+      "median_latency_ms": 8.2598,
+      "p95_latency_ms": 11.464,
+      "mean_server_time_ms": 1.9
+    },
+    {
+      "shards": 4,
+      "query": "classification_filter",
+      "repetitions": 30,
+      "mean_latency_ms": 8.4999,
+      "median_latency_ms": 8.8075,
+      "p95_latency_ms": 11.3837,
+      "mean_server_time_ms": 1.7333
+    },
+    {
+      "shards": 4,
+      "query": "nested_ingredient_search",
+      "repetitions": 30,
+      "mean_latency_ms": 8.4976,
+      "median_latency_ms": 8.2727,
+      "p95_latency_ms": 10.8049,
+      "mean_server_time_ms": 1.7333
+    },
+    {
+      "shards": 4,
+      "query": "classification_aggregation",
+      "repetitions": 30,
+      "mean_latency_ms": 7.6477,
+      "median_latency_ms": 7.7411,
+      "p95_latency_ms": 9.3108,
+      "mean_server_time_ms": 2.5333
+    },
+    {
+      "shards": 4,
+      "query": "processing_metrics_aggregation",
+      "repetitions": 30,
+      "mean_latency_ms": 8.6342,
+      "median_latency_ms": 8.4667,
+      "p95_latency_ms": 10.5743,
+      "mean_server_time_ms": 3.8667
+    }
+  ],
+  "storage_results": [
+    {
+      "shards": 1,
+      "index": "products-benchmark-1shard",
+      "products": 100000,
+      "lucene_documents": 1682513,
+      "storage_bytes": 265880057,
+      "storage_mib": 253.563
+    },
+    {
+      "shards": 2,
+      "index": "products-benchmark-2shards",
+      "products": 100000,
+      "lucene_documents": 1682513,
+      "storage_bytes": 268692618,
+      "storage_mib": 256.2452
+    },
+    {
+      "shards": 4,
+      "index": "products-benchmark-4shards",
+      "products": 100000,
+      "lucene_documents": 1682513,
+      "storage_bytes": 272263237,
+      "storage_mib": 259.6505
+    }
+  ]
+}

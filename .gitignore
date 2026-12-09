@@ -48,3 +48,5 @@ Thumbs.db
 # Official identity reference and source documentation
 !data/sources/official-additive-names.csv
 !data/sources/SOURCES.md
+
+!data/processed/knowledge-base-v4.json
