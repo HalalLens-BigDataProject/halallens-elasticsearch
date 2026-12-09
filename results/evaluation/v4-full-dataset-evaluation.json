@@ -1,0 +1,57 @@
+{
+  "validation": {
+    "source_rows": 100000,
+    "source_unique_barcodes": 100000,
+    "indexed_products": 100000,
+    "unique_barcodes": 100000,
+    "unique_product_ids": 100000,
+    "duplicate_barcodes": 0,
+    "duplicate_product_ids": 0,
+    "missing_barcodes": 0,
+    "missing_product_ids": 0,
+    "missing_products_from_index": 0,
+    "unexpected_products_in_index": 0,
+    "test_products": 0,
+    "invalid_metrics": 0,
+    "knowledge_base_versions": {
+      "1e6ff57a9d42c26990a3d28acce0d775bcdbf8fabb0f10e12974f650370dd8cb": 100000
+    },
+    "all_products_use_v4": true
+  },
+  "classification": {
+    "counts": {
+      "MUSHBOOH": 59305,
+      "NEEDS_VERIFICATION": 31684,
+      "HARAM": 4224,
+      "HALAL": 4787
+    },
+    "percentages": {
+      "MUSHBOOH": 59.305,
+      "NEEDS_VERIFICATION": 31.684,
+      "HARAM": 4.224,
+      "HALAL": 4.787
+    }
+  },
+  "ingredient_matching": {
+    "total_ingredients": 1920031,
+    "matched_ingredients": 1752203,
+    "unknown_ingredients": 167828,
+    "coverage_percent": 91.259099
+  },
+  "bloom_filter": {
+    "target_false_positive_probability": 0.001,
+    "total_candidate_lookups": 2741711,
+    "exact_lookups": 2181322,
+    "avoided_lookups": 560389,
+    "bloom_hits": 2181322,
+    "bloom_misses": 560389,
+    "false_positives": 211,
+    "lookup_reduction_percent": 20.43939,
+    "observed_false_positive_rate_percent": 0.037638,
+    "estimated_exact_lookup_reduction_factor": 1.256903
+  },
+  "processing": {
+    "total_product_processing_time_ms": 5796926.4753,
+    "average_product_processing_time_ms": 57.9693
+  }
+}

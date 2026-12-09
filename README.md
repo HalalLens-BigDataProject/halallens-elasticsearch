@@ -1,4 +1,4 @@
-﻿# HalalLens — Elasticsearch
+# HalalLens — Elasticsearch
 
 Elasticsearch storage, knowledge base management, and information retrieval component of HalalLens, an academic Big Data Engineering project for intelligent ingredient-based halal food analysis.
 
@@ -35,12 +35,12 @@ Kafka: products-clean
 Spark Classification
     Bloom Filter + Exact Lookup
           |
-          +---- Elasticsearch: knowledge-base-v3
+          +---- Elasticsearch: knowledge-base-v4
           |
-          +---- Elasticsearch: products
+          +---- Elasticsearch: products-v4
           |
           v
-Kafka: products-classified
+Kafka: products-classified-v4
           |
           v
 Spark Windowed Streaming
@@ -66,7 +66,7 @@ The repository also supports the `scan-requests` topic integration through the w
 
 ## Knowledge Base Evolution
 
-The knowledge base was developed through three versioned snapshots to improve ingredient coverage and support more conservative classification decisions.
+The knowledge base was developed through four versioned snapshots to improve ingredient coverage and support more conservative classification decisions.
 
 | Metric | V1 | V2 | V3 |
 |---|---:|---:|---:|
@@ -89,7 +89,7 @@ The second snapshot improves coverage by adding commonly encountered ingredients
 
 The third snapshot introduces additional sensitive ingredient records, including animal-derived ingredients, alcoholic ingredients, and ingredients requiring origin verification.
 
-V3 is the active knowledge base used by the current classification pipeline.
+V4 is the active knowledge base used by the final classification pipeline.
 
 ### Ingredient Record Structure
 
@@ -127,8 +127,10 @@ Imported classifications and additional enrichment records are academic referenc
 |---|---|
 | knowledge-base-v1 | Initial ingredient knowledge base |
 | knowledge-base-v2 | Extended ingredient knowledge base |
-| knowledge-base-v3 | Active sensitive-ingredient-enriched knowledge base |
-| products | Classified product documents |
+| knowledge-base-v3 | Historical knowledge base |
+| knowledge-base-v4 | Final expanded knowledge base |
+| products | Historical classified products |
+| products-v4 | Final classified products |
 | bloom-evaluation | Bloom filter benchmark and evaluation results |
 | flagged-ingredients-5m | Windowed ingredient statistics |
 
@@ -283,13 +285,13 @@ The Bloom filter is used to optimize membership checking, not to determine wheth
 
 | Parameter | Value |
 |---|---:|
-| Expected insertions | 1,262 |
+| Expected insertions | 6,042 |
 | Target false positive rate | 0.001 |
-| Bit array size | 18,145 bits |
+| Bit array size | 86,870 bits |
 | Hash functions | 10 |
-| Allocated bit storage | 2,272 bytes |
-| Fill ratio | 0.501020 |
-| Estimated false positive rate | 0.000997 |
+| Allocated bit storage | 10,864 bytes |
+| Fill ratio | 0.500242 |
+| Estimated false positive rate | 0.000981 |
 
 The estimated false positive rate is based on the filter configuration and occupancy. Actual workload-dependent false positives are measured separately.
 
@@ -312,7 +314,7 @@ Query placeholders must be replaced with actual input values before execution.
 ### Example: Exact Ingredient Lookup
 
 ```json
-GET knowledge-base-v3/_search
+GET knowledge-base-v4/_search
 {
   "query": {
     "bool": {
@@ -342,7 +344,7 @@ GET knowledge-base-v3/_search
 ### Example: Product Classification Distribution
 
 ```json
-GET products/_search
+GET products-v4/_search
 {
   "size": 0,
   "aggs": {
@@ -449,7 +451,7 @@ The integration includes:
 - Streaming checkpoint recovery.
 - Persistent Docker volumes.
 
-The complete 100,000-product dataset evaluation is currently in progress. Final dataset-level metrics will be reported after processing and consistency validation are completed.
+The complete 100,000-product dataset evaluation was successfully completed on December 9, 2026.
 
 ## Resource Management and Recovery
 
@@ -474,7 +476,7 @@ Sequential execution is a resource-management strategy and is not equivalent to 
 - Coverage and classification agreement do not measure ground-truth accuracy.
 - Local single-node execution does not demonstrate multi-node cluster scalability.
 - Kafka and Elasticsearch writes are not transactionally atomic.
-- Final full-dataset and downstream analytics validation remain separate stages.
+- Full dataset integrity validation is complete. Downstream analytics require separate validation.
 - Bash provisioning has not been tested locally.
 
 ## Security
@@ -495,6 +497,154 @@ This repository is responsible for:
 - Supporting Bloom filter classification and evaluation.
 
 Kafka ingestion, cleaning, batch analytics, windowed streaming, dashboard development, and the web application are maintained in separate team repositories.
+
+
+## Final Knowledge Base V4
+
+| Metric | V1 | V2 | V3 | V4 |
+|---|---:|---:|---:|---:|
+| Records | 773 | 795 | 847 | 3,480 |
+| Unique terms | 1,179 | 1,210 | 1,262 | 6,042 |
+| HALAL | 599 | 599 | 599 | 708 |
+| HARAM | 4 | 4 | 24 | 24 |
+| MUSHBOOH | 137 | 141 | 164 | 199 |
+| NEEDS_VERIFICATION | 33 | 51 | 60 | 2,549 |
+
+V4 uses Open Food Facts taxonomy references to expand ingredient
+identity coverage. Classification decisions remain academic
+reference judgments and require independent review.
+
+### Knowledge Base Coverage
+
+| Metric | V3 | V4 |
+|---|---:|---:|
+| Raw ingredient identity coverage | 37.33% | 93.38% |
+| Raw additive identity coverage | 86.80% | 99.93% |
+
+![Knowledge base growth](results/figures/knowledge-base-growth.png)
+
+![Knowledge base coverage](results/figures/knowledge-base-coverage.png)
+
+## Final Dataset Evaluation
+
+The complete dataset was processed through Kafka, Spark cleaning,
+Bloom-assisted classification and Elasticsearch indexing.
+
+### Data Integrity
+
+| Metric | Result |
+|---|---:|
+| Original products | 100,000 |
+| Indexed products | 100,000 |
+| Unique barcodes | 100,000 |
+| Duplicate products | 0 |
+| Missing products | 0 |
+| Unexpected products | 0 |
+| Invalid metrics | 0 |
+| Products using V4 | 100% |
+
+### Classification Results
+
+| Status | Products | Percentage |
+|---|---:|---:|
+| HALAL | 4,787 | 4.787% |
+| HARAM | 4,224 | 4.224% |
+| MUSHBOOH | 59,305 | 59.305% |
+| NEEDS_VERIFICATION | 31,684 | 31.684% |
+
+![Product classification](results/figures/product-classification-v4.png)
+
+### Ingredient Matching
+
+| Metric | Result |
+|---|---:|
+| Total ingredient occurrences | 1,920,031 |
+| Matched ingredients | 1,752,203 |
+| Unknown ingredients | 167,828 |
+| Matching coverage | 91.2591% |
+
+![Ingredient matching](results/figures/ingredient-matching-v4.png)
+
+### Bloom Filter Performance
+
+| Metric | Result |
+|---|---:|
+| Candidate lookups | 2,741,711 |
+| Exact lookups | 2,181,322 |
+| Avoided lookups | 560,389 |
+| Lookup reduction | 20.4394% |
+| Real workload false positives | 211 |
+| Real workload FPR | 0.037638% |
+| Synthetic observed FPR | 0.1016% |
+| Observed synthetic false negatives | 0 |
+| Bloom Filter estimated memory | 10,944 bytes |
+| HashSet estimated memory | 532,048 bytes |
+| Estimated memory reduction | 97.94% |
+| Average product processing time | 57.9693 ms |
+
+![Lookup reduction](results/figures/elasticsearch-lookup-reduction.png)
+
+![Memory comparison](results/figures/bloom-vs-hashset-memory.png)
+
+![False positive rate](results/figures/bloom-false-positive-rate.png)
+
+## Final Integration Configuration
+
+| Component | Value |
+|---|---|
+| Kafka input topic | products-clean |
+| Kafka output topic | products-classified-v4 |
+| Knowledge base index | knowledge-base-v4 |
+| Products index | products-v4 |
+| Classification checkpoint | checkpoints/classification-v4 |
+
+Historical indexes and Kafka topics are preserved for comparison.
+
+The downstream analytics and dashboard components must use the V4
+destinations for the final dataset.
+
+## V4 Deployment and Reproduction
+
+The V4 loader requires the V3 index and the prepared local
+data/processed/knowledge-base-v4.json snapshot.
+
+Run:
+
+    python scripts/load-knowledge-base-v4.py
+
+The loader validates all records and refuses to overwrite an
+existing V4 index.
+
+The prepared V4 snapshot is currently retained locally pending
+review of combined source redistribution requirements.
+
+The development scripts require historical indexes, taxonomy
+snapshots and intermediate frequency analysis files.
+
+Final evaluation:
+
+    python scripts/evaluate-full-dataset-v4.py
+    python scripts/generate-v4-figures.py
+
+The evaluation requires the original dataset and completed product
+index. Figure generation also requires the companion Scala
+evaluation output.
+
+Selected results are preserved under results/evaluation and
+results/figures.
+
+## V4 Evaluation Limitations
+
+- Ingredient matching coverage does not measure halal accuracy.
+- Taxonomy ancestors may influence product classification.
+- Some unknown terms are labeling or parsing artifacts.
+- Religious reference evidence requires independent review.
+- Lookup reduction uses a theoretical all-candidate baseline.
+- Memory measurements are JVM object-size estimates.
+- Mean processing latency is not total streaming execution time.
+- The final replay used local Spark execution.
+- The system does not provide official halal certification.
+
 
 ## Academic Use
 

@@ -1,4 +1,4 @@
-﻿# Knowledge Base Data Sources
+# Knowledge Base Data Sources
 
 ## E-Number Halal Status Reference
 
@@ -38,3 +38,44 @@ Product predictions do not constitute halal certification.
 
 The external HalalLens reference provider is not affiliated
 with this academic project.
+
+
+## Open Food Facts - V4 Identity Enrichment
+
+- Provider: Open Food Facts contributors.
+- Website: https://world.openfoodfacts.org/
+- Terms: https://world.openfoodfacts.org/terms-of-use
+- Ingredient taxonomy:
+  https://static.openfoodfacts.org/data/taxonomies/ingredients.json
+- Additive taxonomy:
+  https://static.openfoodfacts.org/data/taxonomies/additives.json
+- Usage: Ingredient identity, additive identity, aliases,
+  and dataset frequency analysis.
+- Changes: Normalization, deduplication, identity enrichment,
+  and project-authored classification rules.
+
+Open Food Facts identity information does not establish
+halal status.
+
+Combined database redistribution requirements must be
+reviewed before publishing the complete V4 snapshot.
+
+## V4 Classification Guidance
+
+Additional general reference providers:
+
+- IFANCA: https://ifanca.org/
+- American Halal Foundation: https://halalfoundation.org/
+- Islamic Services of America: https://www.halalcertification.org/
+- UK Food Standards Agency: https://www.food.gov.uk/
+
+Reference classifications are academic interpretations.
+Individual evidence links require independent verification.
+
+## AI Assistance
+
+AI assistance was used during implementation, debugging,
+knowledge base enrichment, evaluation, and documentation.
+
+The project team is responsible for reviewing the generated
+code, classification rules, evidence, and final results.

@@ -1,0 +1,19 @@
+{
+  "source_rows": 100000,
+  "source_unique_barcodes": 100000,
+  "indexed_products": 100000,
+  "unique_barcodes": 100000,
+  "unique_product_ids": 100000,
+  "duplicate_barcodes": 0,
+  "duplicate_product_ids": 0,
+  "missing_barcodes": 0,
+  "missing_product_ids": 0,
+  "missing_products_from_index": 0,
+  "unexpected_products_in_index": 0,
+  "test_products": 0,
+  "invalid_metrics": 0,
+  "knowledge_base_versions": {
+    "1e6ff57a9d42c26990a3d28acce0d775bcdbf8fabb0f10e12974f650370dd8cb": 100000
+  },
+  "all_products_use_v4": true
+}

@@ -1,6 +1,6 @@
 {
   "knowledge_base_distribution": {
-    "index": "knowledge-base-v1",
+    "index": "knowledge-base-v4",
     "body": {
       "size": 0,
       "aggs": {
@@ -14,7 +14,7 @@
     }
   },
   "knowledge_base_verification": {
-    "index": "knowledge-base-v1",
+    "index": "knowledge-base-v4",
     "body": {
       "size": 0,
       "aggs": {
@@ -32,7 +32,7 @@
     }
   },
   "product_classification_distribution": {
-    "index": "products",
+    "index": "products-v4",
     "body": {
       "size": 0,
       "aggs": {
@@ -46,7 +46,7 @@
     }
   },
   "top_flagged_ingredients": {
-    "index": "products",
+    "index": "products-v4",
     "body": {
       "size": 0,
       "aggs": {
@@ -70,7 +70,7 @@
     }
   },
   "classification_per_five_minutes": {
-    "index": "products",
+    "index": "products-v4",
     "body": {
       "size": 0,
       "aggs": {
@@ -106,7 +106,7 @@
     }
   },
   "processing_latency": {
-    "index": "products",
+    "index": "products-v4",
     "body": {
       "size": 0,
       "aggs": {
@@ -129,7 +129,7 @@
     }
   },
   "bloom_filter_statistics": {
-    "index": "products",
+    "index": "products-v4",
     "body": {
       "size": 0,
       "aggs": {
@@ -167,7 +167,7 @@
     }
   },
   "data_source_distribution": {
-    "index": "products",
+    "index": "products-v4",
     "body": {
       "size": 0,
       "aggs": {
@@ -181,7 +181,7 @@
     }
   },
   "test_data_distribution": {
-    "index": "products",
+    "index": "products-v4",
     "body": {
       "size": 0,
       "aggs": {
@@ -194,7 +194,7 @@
     }
   },
   "top_unknown_ingredients": {
-    "index": "products",
+    "index": "products-v4",
     "body": {
       "size": 0,
       "aggs": {
@@ -208,7 +208,7 @@
     }
   },
   "ingredient_coverage": {
-    "index": "products",
+    "index": "products-v4",
     "body": {
       "size": 0,
       "aggs": {
@@ -328,7 +328,7 @@
     }
   },
   "classification_by_event_time": {
-    "index": "products",
+    "index": "products-v4",
     "body": {
       "size": 0,
       "aggs": {

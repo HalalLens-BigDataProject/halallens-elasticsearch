@@ -1,0 +1,14 @@
+{
+  "index": "knowledge-base-v4",
+  "records": 3480,
+  "unique_lookup_terms": 6042,
+  "classification_distribution": {
+    "HALAL": 708,
+    "MUSHBOOH": 199,
+    "HARAM": 24,
+    "NEEDS_VERIFICATION": 2549
+  },
+  "source_data_matches_index": true,
+  "duplicate_ids": 0,
+  "conflicting_lookup_terms": 0
+}

@@ -1,0 +1,45 @@
+{
+  "knowledge_base": "V4",
+  "candidate_version_sha256": "1e6ff57a9d42c26990a3d28acce0d775bcdbf8fabb0f10e12974f650370dd8cb",
+  "total_records": 3480,
+  "unique_lookup_terms": 6042,
+  "updated_records": 70,
+  "classification_changes": {
+    "HALAL": 53,
+    "MUSHBOOH": 17
+  },
+  "classification_distribution": {
+    "HALAL": 708,
+    "MUSHBOOH": 199,
+    "HARAM": 24,
+    "NEEDS_VERIFICATION": 2549
+  },
+  "ingredients": {
+    "total_occurrences": 2587187,
+    "recognized_occurrences": 2415899,
+    "unknown_occurrences": 171288,
+    "ambiguous_occurrences": 0,
+    "identity_coverage_percent": 93.3794,
+    "classification_occurrences": {
+      "HALAL": 1516658,
+      "MUSHBOOH": 410516,
+      "NEEDS_VERIFICATION": 482719,
+      "HARAM": 6006
+    },
+    "halal_haram_label_coverage_percent": 58.854
+  },
+  "additives": {
+    "total_occurrences": 281590,
+    "recognized_occurrences": 281390,
+    "unknown_occurrences": 200,
+    "ambiguous_occurrences": 0,
+    "identity_coverage_percent": 99.929,
+    "classification_occurrences": {
+      "HALAL": 197701,
+      "MUSHBOOH": 69767,
+      "NEEDS_VERIFICATION": 13862,
+      "HARAM": 60
+    },
+    "halal_haram_label_coverage_percent": 70.2301
+  }
+}
