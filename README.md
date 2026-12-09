@@ -277,3 +277,23 @@ and analytics query templates.
 Kafka ingestion, product cleaning, windowed streaming,
 batch analytics, dashboard development, and the web application
 are maintained in separate project repositories.
+
+## Team Environment Compatibility
+
+Validated on December 9, 2026:
+
+- Elasticsearch server: 8.13.4
+- Python Elasticsearch client: 8.13.2
+- Apache Kafka: 3.9.1
+- Docker-based local environment
+
+All 46 automated tests passed on Elasticsearch 8.13.4.
+All 773 knowledge base records were indexed successfully.
+The exported 1179 lookup terms and knowledge base version
+match the previously validated snapshot.
+
+The windowed streaming mapping supports the downstream
+fields ingredient, kind, and count.
+
+Full streaming integration and real product evaluation
+remain separate validation stages.

@@ -296,13 +296,28 @@
           "aggs": {
             "ingredients": {
               "terms": {
-                "field": "ingredient_name",
-                "size": 20
+                "field": "ingredient",
+                "size": 20,
+                "order": {
+                  "occurrences": "desc"
+                }
               },
               "aggs": {
                 "occurrences": {
                   "sum": {
-                    "field": "occurrence_count"
+                    "field": "count"
+                  }
+                },
+                "ingredient_kinds": {
+                  "terms": {
+                    "field": "kind"
+                  },
+                  "aggs": {
+                    "occurrences": {
+                      "sum": {
+                        "field": "count"
+                      }
+                    }
                   }
                 }
               }
