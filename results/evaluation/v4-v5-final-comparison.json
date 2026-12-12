@@ -1,0 +1,95 @@
+{
+  "comparison": "HalalLens V4 vs V5",
+  "dataset": {
+    "V4": 100000,
+    "V5": 100000,
+    "common_products": 100000,
+    "same_product_set": true,
+    "duplicate_barcodes": 0
+  },
+  "classification": {
+    "V4": {
+      "MUSHBOOH": 59305,
+      "NEEDS_VERIFICATION": 31684,
+      "HARAM": 4224,
+      "HALAL": 4787
+    },
+    "V5": {
+      "HALAL": 7003,
+      "HARAM": 4222,
+      "MUSHBOOH": 63426,
+      "NEEDS_VERIFICATION": 25349
+    },
+    "unchanged_products": 92017,
+    "changed_products": 7983,
+    "transitions": {
+      "NEEDS_VERIFICATION -> HALAL": 2913,
+      "NEEDS_VERIFICATION -> MUSHBOOH": 3989,
+      "HARAM -> MUSHBOOH": 186,
+      "HALAL -> NEEDS_VERIFICATION": 592,
+      "HALAL -> MUSHBOOH": 107,
+      "MUSHBOOH -> HARAM": 149,
+      "NEEDS_VERIFICATION -> HARAM": 35,
+      "MUSHBOOH -> NEEDS_VERIFICATION": 10,
+      "MUSHBOOH -> HALAL": 2
+    }
+  },
+  "ingredient_matching": {
+    "V4": {
+      "total_ingredients": 1920031,
+      "matched_ingredients": 1752203,
+      "unknown_ingredients": 167828,
+      "coverage_percent": 91.259099
+    },
+    "V5": {
+      "total_ingredients": 2036857,
+      "matched_ingredients": 1897481,
+      "unknown_ingredients": 139376,
+      "coverage_percent": 93.15730068433867
+    },
+    "coverage_change_percentage_points": 1.8982
+  },
+  "bloom_filter": {
+    "V4": {
+      "target_false_positive_probability": 0.001,
+      "total_candidate_lookups": 2741711,
+      "exact_lookups": 2181322,
+      "avoided_lookups": 560389,
+      "bloom_hits": 2181322,
+      "bloom_misses": 560389,
+      "false_positives": 211,
+      "lookup_reduction_percent": 20.43939,
+      "observed_false_positive_rate_percent": 0.037638,
+      "estimated_exact_lookup_reduction_factor": 1.256903
+    },
+    "V5": {
+      "known_terms": 6185,
+      "target_false_positive_probability": 0.001,
+      "total_candidate_lookups": 2874726,
+      "exact_lookups": 2346793,
+      "avoided_lookups": 527933,
+      "false_positives": 384,
+      "bloom_hits": 2346793,
+      "bloom_misses": 527933,
+      "lookup_reduction_percent": 18.36463718629184,
+      "observed_false_positive_rate_percent": 0.07268363501458405
+    },
+    "lookup_reduction_change_percentage_points": -2.0748
+  },
+  "processing": {
+    "V4_average_ms": 57.9693,
+    "V5_average_ms": 110.60119327,
+    "average_time_change_percent": 90.79
+  },
+  "ingredient_category_comparison": {
+    "status": "Not directly comparable",
+    "reason": "V4 does not contain the detailed ingredient category arrays introduced in V5."
+  },
+  "validation_notes": [
+    "Both versions contain the same 100000 products.",
+    "Ingredient coverage is not classification accuracy.",
+    "V4 and V5 use different classification and ingredient-processing versions.",
+    "Bloom Filter false positives must be interpreted using each version's evaluation methodology.",
+    "Processing time is recorded product processing time, not total streaming wall-clock time."
+  ]
+}

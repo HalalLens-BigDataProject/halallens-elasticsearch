@@ -168,6 +168,18 @@
       },
       "requires_verification": {
         "type": "boolean"
+      },
+      "ingredients_halal": {
+        "type": "keyword"
+      },
+      "ingredients_haram": {
+        "type": "keyword"
+      },
+      "ingredients_suspect": {
+        "type": "keyword"
+      },
+      "ingredients_needs_verification": {
+        "type": "keyword"
       }
     }
   }

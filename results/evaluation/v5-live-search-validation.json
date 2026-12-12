@@ -1,0 +1,371 @@
+{
+  "elasticsearch_version": "9.6.0",
+  "total_tests": 24,
+  "passed": 24,
+  "failed": 0,
+  "validation_passed": true,
+  "tests": [
+    {
+      "test": "Product count",
+      "passed": true,
+      "details": 100000
+    },
+    {
+      "test": "Knowledge base count",
+      "passed": true,
+      "details": 3595
+    },
+    {
+      "test": "Exact barcode search",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Original ingredients text",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Product classification",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Classification reasons",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Flagged ingredient evidence",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Ingredient lookup: gelatin",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Ingredient lookup: gelatine",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Ingredient lookup: E441",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Ingredient lookup: GELATIN",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Ingredient lookup: e441",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Full-text product search",
+      "passed": true,
+      "details": [
+        "Barbecue sauce, barbecue",
+        "Barbecue sauce",
+        "Barbecue Sauce",
+        "Barbecue sauce",
+        "Barbecue sauce"
+      ]
+    },
+    {
+      "test": "Combined status and ingredient filter",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Nested ingredient search",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Nested evidence search",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Live classification aggregation",
+      "passed": true,
+      "details": {
+        "MUSHBOOH": 63426,
+        "NEEDS_VERIFICATION": 25349,
+        "HALAL": 7003,
+        "HARAM": 4222
+      }
+    },
+    {
+      "test": "Ingredient aggregation consistency",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Bloom metric aggregation",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Live ingredient aggregation: halal",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Live ingredient aggregation: haram",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Live ingredient aggregation: suspect",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Live ingredient aggregation: unknown",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Live ingredient aggregation: needs_verification",
+      "passed": true,
+      "details": null
+    }
+  ],
+  "dashboard_metrics": {
+    "products": 100000,
+    "knowledge_base_records": 3595,
+    "classification": {
+      "MUSHBOOH": 63426,
+      "NEEDS_VERIFICATION": 25349,
+      "HALAL": 7003,
+      "HARAM": 4222
+    },
+    "ingredient_occurrences": 2036857.0,
+    "matched_occurrences": 1897481.0,
+    "unknown_occurrences": 139376.0,
+    "coverage_percent": 93.15730068433867,
+    "exact_lookups": 2346793.0,
+    "avoided_lookups": 527933.0,
+    "lookup_reduction_percent": 18.36463718629184,
+    "false_positives": 384.0,
+    "average_processing_time_ms": 110.60119327,
+    "top_ingredients": {
+      "halal": [
+        {
+          "key": "salt",
+          "doc_count": 59823
+        },
+        {
+          "key": "sugar",
+          "doc_count": 46908
+        },
+        {
+          "key": "water",
+          "doc_count": 43752
+        },
+        {
+          "key": "vegetable oil",
+          "doc_count": 29697
+        },
+        {
+          "key": "starch",
+          "doc_count": 23504
+        },
+        {
+          "key": "wheat",
+          "doc_count": 22252
+        },
+        {
+          "key": "corn syrup",
+          "doc_count": 21654
+        },
+        {
+          "key": "glucose",
+          "doc_count": 19940
+        },
+        {
+          "key": "wheat flour",
+          "doc_count": 18769
+        },
+        {
+          "key": "milk",
+          "doc_count": 18634
+        }
+      ],
+      "haram": [
+        {
+          "key": "pork",
+          "doc_count": 3193
+        },
+        {
+          "key": "wine",
+          "doc_count": 779
+        },
+        {
+          "key": "pork meat",
+          "doc_count": 740
+        },
+        {
+          "key": "white wine",
+          "doc_count": 353
+        },
+        {
+          "key": "lard",
+          "doc_count": 238
+        },
+        {
+          "key": "liqueur wine",
+          "doc_count": 178
+        },
+        {
+          "key": "pork stock",
+          "doc_count": 76
+        },
+        {
+          "key": "pork skin",
+          "doc_count": 67
+        },
+        {
+          "key": "rice wine",
+          "doc_count": 66
+        },
+        {
+          "key": "beer",
+          "doc_count": 60
+        }
+      ],
+      "suspect": [
+        {
+          "key": "flavouring",
+          "doc_count": 42501
+        },
+        {
+          "key": "natural flavors",
+          "doc_count": 33995
+        },
+        {
+          "key": "artificial flavors",
+          "doc_count": 15897
+        },
+        {
+          "key": "lecithins",
+          "doc_count": 14440
+        },
+        {
+          "key": "e322i - lecithin",
+          "doc_count": 14396
+        },
+        {
+          "key": "modified starch",
+          "doc_count": 13950
+        },
+        {
+          "key": "colour",
+          "doc_count": 13080
+        },
+        {
+          "key": "preservative",
+          "doc_count": 11894
+        },
+        {
+          "key": "enzyme",
+          "doc_count": 10811
+        },
+        {
+          "key": "natural and artificial flavouring",
+          "doc_count": 9764
+        }
+      ],
+      "unknown": [
+        {
+          "key": "en:contains-one-and-more-of-the-following",
+          "doc_count": 1916
+        },
+        {
+          "key": "en:contains-less-than-2-of",
+          "doc_count": 1422
+        },
+        {
+          "key": "en:contains-2-and-less-of-each-of-the-following",
+          "doc_count": 1272
+        },
+        {
+          "key": "en:contains-2-and-less-of-the-following",
+          "doc_count": 1247
+        },
+        {
+          "key": "en:less-than-2-of",
+          "doc_count": 1090
+        },
+        {
+          "key": "en:to-preserve-freshness",
+          "doc_count": 1068
+        },
+        {
+          "key": "en:contains-less-than-2-of-the-following",
+          "doc_count": 782
+        },
+        {
+          "key": "en:6",
+          "doc_count": 470
+        },
+        {
+          "key": "en:a-milk-derivative",
+          "doc_count": 428
+        },
+        {
+          "key": "en:artificial",
+          "doc_count": 387
+        }
+      ],
+      "needs_verification": [
+        {
+          "key": "citric acid",
+          "doc_count": 23935
+        },
+        {
+          "key": "minerals",
+          "doc_count": 20280
+        },
+        {
+          "key": "e375",
+          "doc_count": 16238
+        },
+        {
+          "key": "thiamin",
+          "doc_count": 15920
+        },
+        {
+          "key": "folate",
+          "doc_count": 15410
+        },
+        {
+          "key": "folic acid",
+          "doc_count": 15395
+        },
+        {
+          "key": "riboflavin",
+          "doc_count": 15292
+        },
+        {
+          "key": "thiamin mononitrate",
+          "doc_count": 14725
+        },
+        {
+          "key": "yeast",
+          "doc_count": 10811
+        },
+        {
+          "key": "sodium carbonates",
+          "doc_count": 8745
+        }
+      ]
+    }
+  }
+}

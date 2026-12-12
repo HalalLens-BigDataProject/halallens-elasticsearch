@@ -1,0 +1,49 @@
+{
+  "settings": {
+    "number_of_shards": 1,
+    "number_of_replicas": 0
+  },
+  "mappings": {
+    "dynamic": "strict",
+    "properties": {
+      "metric_type": {"type": "keyword"},
+      "pipeline_stage": {"type": "keyword"},
+      "classification_version": {"type": "keyword"},
+      "knowledge_base_version": {"type": "keyword"},
+      "elasticsearch_version": {"type": "keyword"},
+      "timestamp": {"type": "date"},
+      "run_id": {"type": "keyword"},
+      "batch_id": {"type": "long"},
+      "products_count": {"type": "long"},
+      "raw_count": {"type": "long"},
+      "clean_count": {"type": "long"},
+      "classified_count": {"type": "long"},
+      "indexed_count": {"type": "long"},
+      "ingredient_occurrences": {"type": "long"},
+      "matched_occurrences": {"type": "long"},
+      "unknown_occurrences": {"type": "long"},
+      "coverage_percent": {"type": "double"},
+      "candidate_queries": {"type": "long"},
+      "exact_lookup_count": {"type": "long"},
+      "avoided_lookup_count": {"type": "long"},
+      "bloom_true_positives": {"type": "long"},
+      "bloom_true_negatives": {"type": "long"},
+      "bloom_false_positives": {"type": "long"},
+      "bloom_false_negatives": {"type": "long"},
+      "false_positive_rate_percent": {"type": "double"},
+      "lookup_reduction_percent": {"type": "double"},
+      "batch_duration_ms": {"type": "double"},
+      "audit_duration_ms": {"type": "double"},
+      "products_per_second": {"type": "double"},
+      "halal_count": {"type": "long"},
+      "haram_count": {"type": "long"},
+      "mushbooh_count": {"type": "long"},
+      "needs_verification_count": {"type": "long"},
+      "classification_mismatches": {"type": "long"},
+      "validation_errors": {"type": "long"},
+      "validation_passed": {"type": "boolean"},
+      "is_test_data": {"type": "boolean"},
+      "source": {"type": "keyword"}
+    }
+  }
+}

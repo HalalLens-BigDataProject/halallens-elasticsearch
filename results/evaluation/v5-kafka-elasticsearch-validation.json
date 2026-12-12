@@ -1,0 +1,17 @@
+{
+  "evaluated_at": "2026-12-12T11:42:57.835444+00:00",
+  "expected_products": 100000,
+  "counts": {
+    "raw_messages": 100000,
+    "raw_unique": 100000,
+    "clean_messages": 100000,
+    "clean_unique": 100000,
+    "classified_messages": 100000,
+    "classified_unique": 100000,
+    "elasticsearch_count": 100000,
+    "elasticsearch_checked": 100000
+  },
+  "errors": {},
+  "error_examples": [],
+  "validation_passed": true
+}

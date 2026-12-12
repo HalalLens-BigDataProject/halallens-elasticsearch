@@ -12,18 +12,6 @@
       "window_end": {
         "type": "date"
       },
-      "ingredient_name": {
-        "type": "keyword"
-      },
-      "classification": {
-        "type": "keyword"
-      },
-      "occurrence_count": {
-        "type": "long"
-      },
-      "processed_at": {
-        "type": "date"
-      },
       "ingredient": {
         "type": "keyword"
       },

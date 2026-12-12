@@ -1,0 +1,30 @@
+{
+  "validation_passed": true,
+  "validated_at": "2026-12-11T22:42:26.466583+00:00",
+  "elasticsearch_version": "9.6.0",
+  "elasticsearch_cluster_uuid": "cwXxd-ugRgy18HcYzEfx8A",
+  "knowledge_base_index": "knowledge-base-v5",
+  "products_index": "products-v5",
+  "knowledge_base_records": 3595,
+  "known_terms": 6185,
+  "source_file_sha256": "c9b247652f9ad3f4d46507a0197cb10c2b6416c1a02114f3352b6e76c449a223",
+  "knowledge_base_version": "924b161d88fbb7fa311a653a9463b259543144e31425e4598adb4fb8e2e8dec1",
+  "indexed_knowledge_base_version": "924b161d88fbb7fa311a653a9463b259543144e31425e4598adb4fb8e2e8dec1",
+  "source_matches_index": true,
+  "mapping_matches": true,
+  "configuration_matches": true,
+  "indexed_products": 100000,
+  "invalid_release_documents": 0,
+  "classification_distribution": {
+    "NEEDS_VERIFICATION": 2895,
+    "MUSHBOOH": 256,
+    "HALAL": 390,
+    "HARAM": 54
+  },
+  "product_knowledge_base_versions": {
+    "924b161d88fbb7fa311a653a9463b259543144e31425e4598adb4fb8e2e8dec1": 100000
+  },
+  "product_classification_versions": {
+    "5.0": 100000
+  }
+}

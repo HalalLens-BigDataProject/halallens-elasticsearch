@@ -1,0 +1,483 @@
+{
+  "validation": {
+    "validation_passed": true,
+    "elasticsearch_version": "9.6.0",
+    "source_rows": 100000,
+    "indexed_products": 100000,
+    "unique_barcodes": 100000,
+    "unique_product_ids": 100000,
+    "knowledge_base_versions": {
+      "924b161d88fbb7fa311a653a9463b259543144e31425e4598adb4fb8e2e8dec1": 100000
+    },
+    "classification_versions": {
+      "5.0": 100000
+    },
+    "errors": {}
+  },
+  "classification": {
+    "counts": {
+      "HALAL": 7003,
+      "HARAM": 4222,
+      "MUSHBOOH": 63426,
+      "NEEDS_VERIFICATION": 25349
+    },
+    "percentages": {
+      "HALAL": 7.002999999999999,
+      "HARAM": 4.222,
+      "MUSHBOOH": 63.426,
+      "NEEDS_VERIFICATION": 25.349
+    }
+  },
+  "ingredient_matching": {
+    "total_ingredients": 2036857,
+    "matched_ingredients": 1897481,
+    "unknown_ingredients": 139376,
+    "coverage_percent": 93.15730068433867
+  },
+  "ingredient_categories": {
+    "halal": 935115,
+    "haram": 6310,
+    "suspect": 371771,
+    "unknown": 139376,
+    "needs_verification": 578318
+  },
+  "bloom_filter": {
+    "known_terms": 6185,
+    "target_false_positive_probability": 0.001,
+    "total_candidate_lookups": 2874726,
+    "exact_lookups": 2346793,
+    "avoided_lookups": 527933,
+    "false_positives": 384,
+    "bloom_hits": 2346793,
+    "bloom_misses": 527933,
+    "lookup_reduction_percent": 18.36463718629184,
+    "observed_false_positive_rate_percent": 0.07268363501458405
+  },
+  "processing": {
+    "total_product_processing_time_ms": 11060119.327,
+    "average_product_processing_time_ms": 110.60119327,
+    "median_product_processing_time_ms": 88.82905,
+    "maximum_product_processing_time_ms": 1006.3894,
+    "p95_product_processing_time_ms": 298.8075
+  },
+  "top_ingredients": {
+    "halal": [
+      [
+        "salt",
+        59823
+      ],
+      [
+        "sugar",
+        46908
+      ],
+      [
+        "water",
+        43752
+      ],
+      [
+        "vegetable oil",
+        29697
+      ],
+      [
+        "starch",
+        23504
+      ],
+      [
+        "wheat",
+        22252
+      ],
+      [
+        "corn syrup",
+        21654
+      ],
+      [
+        "glucose",
+        19940
+      ],
+      [
+        "wheat flour",
+        18769
+      ],
+      [
+        "milk",
+        18634
+      ],
+      [
+        "iron",
+        15819
+      ],
+      [
+        "garlic",
+        14697
+      ],
+      [
+        "corn starch",
+        14499
+      ],
+      [
+        "onion",
+        14406
+      ],
+      [
+        "soybean oil",
+        13468
+      ],
+      [
+        "soy lecithin",
+        13298
+      ],
+      [
+        "vinegar",
+        11875
+      ],
+      [
+        "dextrose",
+        10562
+      ],
+      [
+        "fructose",
+        10405
+      ],
+      [
+        "palm oil",
+        9757
+      ]
+    ],
+    "haram": [
+      [
+        "pork",
+        3193
+      ],
+      [
+        "wine",
+        779
+      ],
+      [
+        "pork meat",
+        740
+      ],
+      [
+        "white wine",
+        353
+      ],
+      [
+        "lard",
+        238
+      ],
+      [
+        "liqueur wine",
+        178
+      ],
+      [
+        "pork stock",
+        76
+      ],
+      [
+        "pork skin",
+        67
+      ],
+      [
+        "rice wine",
+        66
+      ],
+      [
+        "pork sausage",
+        60
+      ],
+      [
+        "beer",
+        60
+      ],
+      [
+        "pork rind",
+        52
+      ],
+      [
+        "pork heart",
+        51
+      ],
+      [
+        "red wine",
+        50
+      ],
+      [
+        "vodka",
+        48
+      ],
+      [
+        "pork liver",
+        34
+      ],
+      [
+        "porcine gelatin",
+        30
+      ],
+      [
+        "dehydrated pork broth",
+        29
+      ],
+      [
+        "rum",
+        25
+      ],
+      [
+        "brandy",
+        21
+      ]
+    ],
+    "suspect": [
+      [
+        "flavouring",
+        42501
+      ],
+      [
+        "natural flavors",
+        33995
+      ],
+      [
+        "artificial flavors",
+        15897
+      ],
+      [
+        "lecithins",
+        14440
+      ],
+      [
+        "e322i - lecithin",
+        14396
+      ],
+      [
+        "modified starch",
+        13950
+      ],
+      [
+        "colour",
+        13080
+      ],
+      [
+        "preservative",
+        11894
+      ],
+      [
+        "enzyme",
+        10811
+      ],
+      [
+        "natural and artificial flavouring",
+        9764
+      ],
+      [
+        "whey",
+        9497
+      ],
+      [
+        "xanthan gum",
+        8618
+      ],
+      [
+        "ferment",
+        8033
+      ],
+      [
+        "microbial culture",
+        8020
+      ],
+      [
+        "mono and diglycerides",
+        7439
+      ],
+      [
+        "modified corn starch",
+        7205
+      ],
+      [
+        "lactic ferments",
+        6885
+      ],
+      [
+        "ammonia caramel",
+        6576
+      ],
+      [
+        "cheese",
+        6353
+      ],
+      [
+        "protein",
+        6058
+      ]
+    ],
+    "unknown": [
+      [
+        "en:contains-one-and-more-of-the-following",
+        1916
+      ],
+      [
+        "en:contains-less-than-2-of",
+        1422
+      ],
+      [
+        "en:contains-2-and-less-of-each-of-the-following",
+        1272
+      ],
+      [
+        "en:contains-2-and-less-of-the-following",
+        1247
+      ],
+      [
+        "en:less-than-2-of",
+        1090
+      ],
+      [
+        "en:to-preserve-freshness",
+        1068
+      ],
+      [
+        "en:contains-less-than-2-of-the-following",
+        782
+      ],
+      [
+        "en:6",
+        470
+      ],
+      [
+        "en:a-milk-derivative",
+        428
+      ],
+      [
+        "en:artificial",
+        387
+      ],
+      [
+        "en:contains-2-and-less-of-salt",
+        349
+      ],
+      [
+        "en:soda",
+        341
+      ],
+      [
+        "en:processed-with-alkali",
+        312
+      ],
+      [
+        "en:to-promote-color-retention",
+        296
+      ],
+      [
+        "en:to-retard-spoilage",
+        285
+      ],
+      [
+        "en:ingredients",
+        284
+      ],
+      [
+        "en:contains-less-than-2-of-salt",
+        279
+      ],
+      [
+        "en:cured-with",
+        277
+      ],
+      [
+        "en:contains-less-than-2-of-each-of-the-following",
+        273
+      ],
+      [
+        "en:contains 2% and less of",
+        255
+      ]
+    ],
+    "needs_verification": [
+      [
+        "citric acid",
+        23935
+      ],
+      [
+        "minerals",
+        20280
+      ],
+      [
+        "e375",
+        16238
+      ],
+      [
+        "thiamin",
+        15920
+      ],
+      [
+        "folate",
+        15410
+      ],
+      [
+        "folic acid",
+        15395
+      ],
+      [
+        "riboflavin",
+        15292
+      ],
+      [
+        "thiamin mononitrate",
+        14725
+      ],
+      [
+        "yeast",
+        10811
+      ],
+      [
+        "sodium carbonates",
+        8745
+      ],
+      [
+        "allura red ac",
+        7895
+      ],
+      [
+        "tartrazine",
+        7283
+      ],
+      [
+        "potassium sorbate",
+        6649
+      ],
+      [
+        "ascorbic acid",
+        6606
+      ],
+      [
+        "guar gum",
+        6510
+      ],
+      [
+        "brilliant blue fcf",
+        5802
+      ],
+      [
+        "carrageenan",
+        5234
+      ],
+      [
+        "sodium phosphates",
+        5016
+      ],
+      [
+        "lactic acid",
+        4707
+      ],
+      [
+        "sodium",
+        4676
+      ]
+    ]
+  },
+  "notes": [
+    "Ingredient coverage is not halal classification accuracy.",
+    "Ingredient category counts represent unique terms per product.",
+    "Candidate lookups may exceed ingredient occurrences.",
+    "Workload FPR assumes Bloom-negative candidates are true negatives.",
+    "Product processing time is not streaming wall-clock time.",
+    "Full Kafka payload agreement requires separate validation."
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "comparison": "HalalLens V4 vs V5",
+  "datasets": {
+    "V4": {
+      "documents": 100000,
+      "unique_barcodes": 100000,
+      "duplicate_barcodes": 0
+    },
+    "V5": {
+      "documents": 100000,
+      "unique_barcodes": 100000,
+      "duplicate_barcodes": 0
+    }
+  },
+  "barcode_comparison": {
+    "common_products": 100000,
+    "v4_only": 0,
+    "v5_only": 0,
+    "exact_same_product_set": true
+  },
+  "classification": {
+    "v4": {
+      "MUSHBOOH": 59305,
+      "NEEDS_VERIFICATION": 31684,
+      "HARAM": 4224,
+      "HALAL": 4787
+    },
+    "v5": {
+      "MUSHBOOH": 63426,
+      "NEEDS_VERIFICATION": 25349,
+      "HALAL": 7003,
+      "HARAM": 4222
+    },
+    "transitions": {
+      "NEEDS_VERIFICATION -> HALAL": 2913,
+      "NEEDS_VERIFICATION -> MUSHBOOH": 3989,
+      "HARAM -> MUSHBOOH": 186,
+      "HALAL -> NEEDS_VERIFICATION": 592,
+      "HALAL -> MUSHBOOH": 107,
+      "MUSHBOOH -> HARAM": 149,
+      "NEEDS_VERIFICATION -> HARAM": 35,
+      "MUSHBOOH -> NEEDS_VERIFICATION": 10,
+      "MUSHBOOH -> HALAL": 2
+    }
+  },
+  "ingredient_categories": {
+    "v4": {
+      "HALAL": 0,
+      "HARAM": 0,
+      "SUSPECT": 0,
+      "UNKNOWN": 167828,
+      "NEEDS_VERIFICATION": 0
+    },
+    "v5": {
+      "HALAL": 935115,
+      "HARAM": 6310,
+      "SUSPECT": 371771,
+      "UNKNOWN": 139376,
+      "NEEDS_VERIFICATION": 578318
+    },
+    "products_with_category_changes": {
+      "ingredients_halal": 96281,
+      "ingredients_suspect": 67489,
+      "ingredients_needs_verification": 84656,
+      "unknown_ingredients": 21964,
+      "ingredients_haram": 4222
+    }
+  },
+  "metrics": {
+    "V4": {
+      "exact_lookup_count": {
+        "total": 2181322,
+        "average": 21.8132
+      },
+      "avoided_lookup_count": {
+        "total": 560389,
+        "average": 5.6039
+      },
+      "bloom_false_positives": {
+        "total": 211,
+        "average": 0.0021
+      },
+      "processing_time_ms": {
+        "total": 5796926.4753,
+        "average": 57.9693
+      },
+      "ingredient_count": {
+        "total": 1920031,
+        "average": 19.2003
+      },
+      "unknown_ingredient_count": {
+        "total": 167828,
+        "average": 1.6783
+      }
+    },
+    "V5": {
+      "exact_lookup_count": {
+        "total": 2346793,
+        "average": 23.4679
+      },
+      "avoided_lookup_count": {
+        "total": 527933,
+        "average": 5.2793
+      },
+      "bloom_false_positives": {
+        "total": 384,
+        "average": 0.0038
+      },
+      "processing_time_ms": {
+        "total": 11060119.327,
+        "average": 110.6012
+      },
+      "ingredient_count": {
+        "total": 2036857,
+        "average": 20.3686
+      },
+      "unknown_ingredient_count": {
+        "total": 139376,
+        "average": 1.3938
+      }
+    }
+  },
+  "changed_products": 98037
+}

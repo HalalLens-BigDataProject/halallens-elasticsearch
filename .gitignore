@@ -50,3 +50,5 @@ Thumbs.db
 !data/sources/SOURCES.md
 
 !data/processed/knowledge-base-v4.json
+
+!data/processed/knowledge-base-v5.json
